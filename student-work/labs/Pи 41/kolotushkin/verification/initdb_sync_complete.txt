@@ -1,0 +1,6 @@
+
+TIME 2026-12-10T19:07:44.901643+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\initdb.exe --sync-only -D D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\pgdata
+���������� ������ �� �����... ��
+
+EXIT 0

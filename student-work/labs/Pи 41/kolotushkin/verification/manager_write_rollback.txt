@@ -1,0 +1,25 @@
+
+TIME 2026-12-10T19:35:50.612258+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+BEGIN
+SET
+ id 
+----
+  1
+(1 row)
+
+INSERT 0 1
+ id | old_price 
+----+-----------
+  1 |    102.50
+(1 row)
+
+UPDATE 1
+ id | product_id | old_price |          changed_at          
+----+------------+-----------+------------------------------
+  1 |         42 |    102.50 | 2026-12-10 22:35:50.57622+03
+(1 row)
+
+ROLLBACK
+
+EXIT 0

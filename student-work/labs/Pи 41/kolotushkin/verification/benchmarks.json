@@ -1,0 +1,134 @@
+[
+  {
+    "mode": "transaction",
+    "port": "6433",
+    "TPS": 1362.555906,
+    "latency_ms": 36.696,
+    "load_started_UTC": "2026-12-11T14:16:54.397315+00:00",
+    "load_finished_UTC": "2026-12-11T14:17:25.345212+00:00",
+    "sample_before_UTC": "2026-12-11T14:17:02.118577+00:00",
+    "sample_after_UTC": "2026-12-11T14:17:11.133103+00:00",
+    "tagged_load_backends": 10,
+    "other_app_backends": 0,
+    "activity": [
+      {
+        "observed_at": "2026-12-11T17:17:08.769972+03:00",
+        "application_name": "k_review_transaction",
+        "state": "active",
+        "backends": 10
+      }
+    ],
+    "pools": {
+      "database": "eshop",
+      "user": "app_backend",
+      "cl_active": "10",
+      "cl_waiting": "40",
+      "cl_active_cancel_req": "0",
+      "cl_waiting_cancel_req": "0",
+      "sv_active": "10",
+      "sv_active_cancel": "0",
+      "sv_being_canceled": "0",
+      "sv_idle": "0",
+      "sv_used": "0",
+      "sv_tested": "0",
+      "sv_login": "0",
+      "maxwait": "0",
+      "maxwait_us": "28382",
+      "pool_mode": "transaction",
+      "load_balance_hosts": ""
+    },
+    "pgbench_alive_after_sample": true
+  },
+  {
+    "mode": "direct",
+    "port": "55433",
+    "TPS": 1119.867274,
+    "latency_ms": 44.648,
+    "load_started_UTC": "2026-12-11T14:17:25.592641+00:00",
+    "load_finished_UTC": "2026-12-11T14:17:56.817461+00:00",
+    "sample_before_UTC": "2026-12-11T14:17:27.474940+00:00",
+    "sample_after_UTC": "2026-12-11T14:17:30.661822+00:00",
+    "tagged_load_backends": 50,
+    "other_app_backends": 10,
+    "activity": [
+      {
+        "observed_at": "2026-12-11T17:17:27.836241+03:00",
+        "application_name": "k_review_direct",
+        "state": "active",
+        "backends": 47
+      },
+      {
+        "observed_at": "2026-12-11T17:17:27.836275+03:00",
+        "application_name": "k_review_direct",
+        "state": "idle",
+        "backends": 3
+      },
+      {
+        "observed_at": "2026-12-11T17:17:27.836291+03:00",
+        "application_name": "k_review_transaction",
+        "state": "idle",
+        "backends": 10
+      }
+    ],
+    "pools": {
+      "database": "eshop",
+      "user": "app_backend",
+      "cl_active": "0",
+      "cl_waiting": "0",
+      "cl_active_cancel_req": "0",
+      "cl_waiting_cancel_req": "0",
+      "sv_active": "0",
+      "sv_active_cancel": "0",
+      "sv_being_canceled": "0",
+      "sv_idle": "10",
+      "sv_used": "0",
+      "sv_tested": "0",
+      "sv_login": "0",
+      "maxwait": "0",
+      "maxwait_us": "0",
+      "pool_mode": "transaction",
+      "load_balance_hosts": ""
+    },
+    "pgbench_alive_after_sample": true
+  },
+  {
+    "mode": "session",
+    "port": "6433",
+    "TPS": 1187.043308,
+    "latency_ms": 42.121,
+    "load_started_UTC": "2026-12-11T14:17:56.967335+00:00",
+    "load_finished_UTC": "2026-12-11T14:18:28.036748+00:00",
+    "sample_before_UTC": "2026-12-11T14:18:14.336051+00:00",
+    "sample_after_UTC": "2026-12-11T14:18:25.778719+00:00",
+    "tagged_load_backends": 15,
+    "other_app_backends": 0,
+    "activity": [
+      {
+        "observed_at": "2026-12-11T17:18:19.936485+03:00",
+        "application_name": "k_review_session",
+        "state": "active",
+        "backends": 15
+      }
+    ],
+    "pools": {
+      "database": "eshop",
+      "user": "app_backend",
+      "cl_active": "15",
+      "cl_waiting": "35",
+      "cl_active_cancel_req": "0",
+      "cl_waiting_cancel_req": "0",
+      "sv_active": "15",
+      "sv_active_cancel": "0",
+      "sv_being_canceled": "0",
+      "sv_idle": "0",
+      "sv_used": "0",
+      "sv_tested": "0",
+      "sv_login": "0",
+      "maxwait": "27",
+      "maxwait_us": "729886",
+      "pool_mode": "session",
+      "load_balance_hosts": ""
+    },
+    "pgbench_alive_after_sample": true
+  }
+]

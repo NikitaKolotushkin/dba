@@ -1,0 +1,11 @@
+
+TIME 2026-12-10T19:35:52.754246+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+SET
+  current_user   | count 
+-----------------+-------
+ analyst_ivanova |  1007
+(1 row)
+
+
+EXIT 0

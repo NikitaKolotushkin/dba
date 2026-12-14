@@ -1,0 +1,12 @@
+{
+  "source_checklist_rows": 64,
+  "statuses": {
+    "Подтверждено": 60,
+    "Частично": 2,
+    "Адаптация": 1,
+    "Внешний этап": 1
+  },
+  "all_required_technical_experiments_run": true,
+  "organizational_fields_missing": true,
+  "external_submission_and_defense_done": false
+}

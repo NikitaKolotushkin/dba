@@ -1,0 +1,150 @@
+
+TIME 2026-12-11T14:16:20.292957+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+BEGIN
+SET
+ current_user  | visible 
+---------------+---------
+ eshop_manager |   20000
+(1 row)
+
+   id    
+---------
+ -900001
+(1 row)
+
+INSERT 0 1
+   id    
+---------
+ -900001
+(1 row)
+
+UPDATE 1
+ROLLBACK
+
+EXIT 0
+
+TIME 2026-12-11T14:16:21.397445+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+BEGIN
+SET
+ current_user  | visible 
+---------------+---------
+ eshop_manager |    1000
+(1 row)
+
+   id    
+---------
+ -900001
+(1 row)
+
+INSERT 0 1
+   id    
+---------
+ -900001
+(1 row)
+
+UPDATE 1
+ROLLBACK
+
+EXIT 0
+
+TIME 2026-12-11T14:16:22.616156+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+BEGIN
+SET
+ current_user  | visible 
+---------------+---------
+ eshop_manager |  200000
+(1 row)
+
+   id    
+---------
+ -900001
+(1 row)
+
+INSERT 0 1
+   id    
+---------
+ -900001
+(1 row)
+
+UPDATE 1
+ROLLBACK
+
+EXIT 0
+
+TIME 2026-12-11T14:16:23.925957+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+BEGIN
+SET
+ current_user  | visible 
+---------------+---------
+ eshop_manager |  600000
+(1 row)
+
+   id    
+---------
+ -900001
+(1 row)
+
+INSERT 0 1
+   id    
+---------
+ -900001
+(1 row)
+
+UPDATE 1
+ROLLBACK
+
+EXIT 0
+
+TIME 2026-12-11T14:16:24.659376+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+BEGIN
+SET
+ current_user  | visible 
+---------------+---------
+ eshop_manager |       0
+(1 row)
+
+   id    
+---------
+ -900001
+(1 row)
+
+INSERT 0 1
+   id    
+---------
+ -900001
+(1 row)
+
+UPDATE 1
+ROLLBACK
+
+EXIT 0
+
+TIME 2026-12-11T14:16:25.597034+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+BEGIN
+SET
+ current_user  | visible 
+---------------+---------
+ eshop_manager |       0
+(1 row)
+
+   id    
+---------
+ -900001
+(1 row)
+
+INSERT 0 1
+   id    
+---------
+ -900001
+(1 row)
+
+UPDATE 1
+ROLLBACK
+
+EXIT 0

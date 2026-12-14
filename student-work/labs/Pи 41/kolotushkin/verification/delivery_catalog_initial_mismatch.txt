@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\final_checks.py", line 36, in <module>
+    assert catalog==structure(D),'Catalog differs'
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Catalog differs

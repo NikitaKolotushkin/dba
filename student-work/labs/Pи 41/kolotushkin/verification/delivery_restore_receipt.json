@@ -1,0 +1,78 @@
+{
+  "time": "2026-12-11 17:20:12.375097+03",
+  "port": "55433",
+  "source": "eshop",
+  "receiver": "k_review_final_20261211",
+  "dump": "D:\\dba-work\\Ruzieva_DBA_20261207\\work\\kolotushkin\\backups\\eshop_final_delivery.dump",
+  "dump_bytes": 12654133,
+  "dump_sha256": "4075860b4e8b7d7b5d30b9f6cdf381499557ada3eeda0e35dc7d68bdcac5ef91",
+  "restore_seconds": 16.141,
+  "all_9_table_fingerprints_equal": true,
+  "catalog_columns_constraints_indexes_policies_acl_views_rls_equal": true,
+  "all_sequences_values_equal": true,
+  "extension_ACL_supplement_applied": true,
+  "column_positions_compared_as_dense_logical_order": true,
+  "tables": [
+    {
+      "table_name": "audit_log",
+      "rows": 0,
+      "digest": null
+    },
+    {
+      "table_name": "categories",
+      "rows": 3,
+      "digest": "3dcd883d434b14cd3a5632f769ef9810"
+    },
+    {
+      "table_name": "customers",
+      "rows": 20000,
+      "digest": "dda0fc40653e199486cbc060ae825068"
+    },
+    {
+      "table_name": "flyway_schema_history",
+      "rows": 9,
+      "digest": "c8c3bba9ca0c873c9d88135d296d61fa"
+    },
+    {
+      "table_name": "order_items",
+      "rows": 600000,
+      "digest": "ff4e020c5138aea0c19560c26e7cc451"
+    },
+    {
+      "table_name": "orders",
+      "rows": 200000,
+      "digest": "bb2764d5a74255f342631ee3b04694c5"
+    },
+    {
+      "table_name": "price_history",
+      "rows": 0,
+      "digest": null
+    },
+    {
+      "table_name": "products",
+      "rows": 1000,
+      "digest": "9b4564f5f1bbaaad781c651efee11549"
+    },
+    {
+      "table_name": "promo_codes",
+      "rows": 2,
+      "digest": "10c0f78e85ca272e6034fac3796ea7c7"
+    }
+  ],
+  "sequence_states": {
+    "audit_log_id_seq": "1|f",
+    "categories_id_seq": "3|t",
+    "customers_id_seq": "20001|t",
+    "order_items_id_seq": "600000|t",
+    "orders_id_seq": "200000|t",
+    "price_history_id_seq": "1|t",
+    "products_id_seq": "1000|t",
+    "promo_codes_id_seq": "2|t"
+  },
+  "chinook_GUI_11_tables_equal": true,
+  "flyway_validate": true,
+  "direct_and_pool_backend_TLS": true,
+  "non_TLS_app_rejected": true,
+  "pgbouncer_final_mode": "transaction",
+  "archiver_failed_count": 0
+}

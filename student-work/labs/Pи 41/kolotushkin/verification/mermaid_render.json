@@ -1,0 +1,31 @@
+{
+  "renderer": "Mermaid bundled with installed VS Code mermaid-markdown-features10.0.0",
+  "module": "D:\\Microsoft VS Code\\fd90a6deb0\\resources\\app\\extensions\\mermaid-markdown-features\\webview-out\\chunk-ZPRTLRWH.js",
+  "method": "mermaid.parse + mermaid.render in isolated headless Chrome; own local documents only",
+  "diagrams": [
+    {
+      "file": "reports\\lab_01\\chinook_erd.mermaid",
+      "parse": true,
+      "SVG_render": true,
+      "svg_bytes": 250178
+    },
+    {
+      "file": "reports\\lab_02\\eshop_initial.mermaid",
+      "parse": true,
+      "SVG_render": true,
+      "svg_bytes": 121738
+    },
+    {
+      "file": "reports\\lab_02\\roles.mermaid",
+      "parse": true,
+      "SVG_render": true,
+      "svg_bytes": 17883
+    },
+    {
+      "file": "reports\\lab_10\\eshop_final.mermaid",
+      "parse": true,
+      "SVG_render": true,
+      "svg_bytes": 199333
+    }
+  ]
+}

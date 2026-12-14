@@ -1,0 +1,12 @@
+ current_user | current_database | visible_orders | forbidden_rows 
+--------------+------------------+----------------+----------------
+ app_backend  | eshop            |           9833 |              0
+(1 row)
+
+ ssl | version |         cipher         
+-----+---------+------------------------
+ t   | TLSv1.3 | TLS_AES_256_GCM_SHA384
+(1 row)
+
+
+EXIT 0

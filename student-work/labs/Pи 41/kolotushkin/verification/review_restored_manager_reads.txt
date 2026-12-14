@@ -1,0 +1,36 @@
+
+TIME 2026-12-11T14:21:16.355792+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+BEGIN
+SET
+ customers 
+-----------
+     20000
+(1 row)
+
+ orders 
+--------
+ 200000
+(1 row)
+
+ROLLBACK
+
+EXIT 0
+
+TIME 2026-12-11T14:21:16.757736+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d k_review_final_20261211
+BEGIN
+SET
+ customers 
+-----------
+     20000
+(1 row)
+
+ orders 
+--------
+ 200000
+(1 row)
+
+ROLLBACK
+
+EXIT 0

@@ -1,0 +1,6 @@
+Fresh check 2026-12-11. Windows console CP866 decoded to UTF-8; private key contents are not read.
+D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\pgdata\server.key LAPTOP-45FB2IRO\CodexSandboxOffline:(R)
+
+Успешно обработано 1 файлов; не удалось обработать 0 файлов
+
+EXIT 0

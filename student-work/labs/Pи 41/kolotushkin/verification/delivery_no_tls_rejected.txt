@@ -1,0 +1,3 @@
+psql: error: connection to server at "127.0.0.1", port 55433 failed: FATAL:  pg_hba.conf rejects connection for host "127.0.0.1", user "app_backend", database "eshop", no encryption
+
+EXIT 2

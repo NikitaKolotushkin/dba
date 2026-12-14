@@ -1,0 +1,102 @@
+
+TIME 2026-12-11T13:27:38.420076+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        | current_database | inet_server_port 
+-------------------------------+------------------+------------------
+ 2026-12-11 16:27:38.369662+03 | eshop            |            55433
+(1 row)
+
+      extname       | extversion 
+--------------------+------------
+ pg_stat_statements | 1.12
+ pgaudit            | 18.0
+ pgcrypto           | 1.4
+ plpgsql            | 1.0
+(4 rows)
+
+ version |         description         |   type   |                script                 |        installed_on        | execution_time | success 
+---------+-----------------------------+----------+---------------------------------------+----------------------------+----------------+---------
+ 1       | initial_eshop_schema        | BASELINE | initial_eshop_schema                  | 2026-12-10 22:25:29.68119  |              0 | t
+ 002     | add products category       | SQL      | V002__add_products_category.sql       | 2026-12-10 22:25:55.2383   |            193 | t
+ 003     | create promo codes          | SQL      | V003__create_promo_codes.sql          | 2026-12-10 22:27:54.83095  |             99 | t
+         | orders summary view         | SQL      | R__orders_summary_view.sql            | 2026-12-10 22:28:06.816304 |             65 | t
+ 004     | add customer loyalty points | SQL      | V004__add_customer_loyalty_points.sql | 2026-12-10 22:30:05.543102 |             57 | t
+ 006     | fix manager id              | SQL      | V006__fix_manager_id.sql              | 2026-12-10 22:30:56.303994 |          14223 | t
+ 007     | add confirmed at safe       | SQL      | V007__add_confirmed_at_safe.sql       | 2026-12-10 22:31:27.77051  |           1746 | t
+ 008     | rename customer name        | SQL      | V008__rename_customer_name.sql        | 2026-12-10 22:31:59.276302 |           1059 | t
+         | orders summary view         | SQL      | R__orders_summary_view.sql            | 2026-12-10 22:32:00.422293 |             19 | t
+(9 rows)
+
+ archived_count |    last_archived_wal     |      last_archived_time       | failed_count 
+----------------+--------------------------+-------------------------------+--------------
+             22 | 000000010000000000000078 | 2026-12-11 16:27:16.227116+03 |            0
+(1 row)
+
+ relname |                                 reloptions                                  
+---------+-----------------------------------------------------------------------------
+ orders  | {autovacuum_vacuum_scale_factor=0.01,autovacuum_analyze_scale_factor=0.005}
+(1 row)
+
+            name            |    setting     | pending_restart 
+----------------------------+----------------+-----------------
+ archive_mode               | on             | f
+ listen_addresses           | 127.0.0.1      | f
+ log_min_duration_statement | 500            | f
+ log_truncate_on_rotation   | off            | f
+ pgaudit.log                | write,ddl,role | f
+ ssl                        | on             | f
+(6 rows)
+
+
+EXIT 0
+
+TIME 2026-12-11T14:19:41.263267+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        | current_database | inet_server_port 
+-------------------------------+------------------+------------------
+ 2026-12-11 17:19:41.216065+03 | eshop            |            55433
+(1 row)
+
+      extname       | extversion 
+--------------------+------------
+ pg_stat_statements | 1.12
+ pgaudit            | 18.0
+ pgcrypto           | 1.4
+ plpgsql            | 1.0
+(4 rows)
+
+ version |         description         |   type   |                script                 |        installed_on        | execution_time | success 
+---------+-----------------------------+----------+---------------------------------------+----------------------------+----------------+---------
+ 1       | initial_eshop_schema        | BASELINE | initial_eshop_schema                  | 2026-12-10 22:25:29.68119  |              0 | t
+ 002     | add products category       | SQL      | V002__add_products_category.sql       | 2026-12-10 22:25:55.2383   |            193 | t
+ 003     | create promo codes          | SQL      | V003__create_promo_codes.sql          | 2026-12-10 22:27:54.83095  |             99 | t
+         | orders summary view         | SQL      | R__orders_summary_view.sql            | 2026-12-10 22:28:06.816304 |             65 | t
+ 004     | add customer loyalty points | SQL      | V004__add_customer_loyalty_points.sql | 2026-12-10 22:30:05.543102 |             57 | t
+ 006     | fix manager id              | SQL      | V006__fix_manager_id.sql              | 2026-12-10 22:30:56.303994 |          14223 | t
+ 007     | add confirmed at safe       | SQL      | V007__add_confirmed_at_safe.sql       | 2026-12-10 22:31:27.77051  |           1746 | t
+ 008     | rename customer name        | SQL      | V008__rename_customer_name.sql        | 2026-12-10 22:31:59.276302 |           1059 | t
+         | orders summary view         | SQL      | R__orders_summary_view.sql            | 2026-12-10 22:32:00.422293 |             19 | t
+(9 rows)
+
+ archived_count |    last_archived_wal     |      last_archived_time       | failed_count 
+----------------+--------------------------+-------------------------------+--------------
+              6 | 00000001000000000000008B | 2026-12-11 17:19:24.572083+03 |            0
+(1 row)
+
+ relname |                                 reloptions                                  
+---------+-----------------------------------------------------------------------------
+ orders  | {autovacuum_vacuum_scale_factor=0.01,autovacuum_analyze_scale_factor=0.005}
+(1 row)
+
+            name            |    setting     | pending_restart 
+----------------------------+----------------+-----------------
+ archive_mode               | on             | f
+ listen_addresses           | 127.0.0.1      | f
+ log_min_duration_statement | 500            | f
+ log_truncate_on_rotation   | off            | f
+ pgaudit.log                | write,ddl,role | f
+ ssl                        | on             | f
+(6 rows)
+
+
+EXIT 0

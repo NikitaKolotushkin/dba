@@ -1,0 +1,28 @@
+
+TIME 2026-12-11T13:44:23.663059+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -P footer=off -d chinook
+                                 version                                 | inet_server_port | current_database 
+-------------------------------------------------------------------------+------------------+------------------
+ PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35229, 64-bit |            55433 | chinook
+
+ pg_encoding_to_char | datlocprovider | datlocale 
+---------------------+----------------+-----------
+ UTF8                | i              | ru
+
+ public_tables 
+---------------
+            11
+
+ rule_number |   type    |   database    |   user_name   |  address  |  auth_method  | error 
+-------------+-----------+---------------+---------------+-----------+---------------+-------
+           1 | hostssl   | {eshop}       | {app_backend} | 127.0.0.1 | scram-sha-256 | 
+           2 | hostnossl | {eshop}       | {app_backend} | 127.0.0.1 | reject        | 
+           3 | local     | {all}         | {all}         |           | scram-sha-256 | 
+           4 | host      | {all}         | {all}         | 127.0.0.1 | scram-sha-256 | 
+           5 | host      | {all}         | {all}         | ::1       | scram-sha-256 | 
+           6 | local     | {replication} | {all}         |           | scram-sha-256 | 
+           7 | host      | {replication} | {all}         | 127.0.0.1 | scram-sha-256 | 
+           8 | host      | {replication} | {all}         | ::1       | scram-sha-256 | 
+
+
+EXIT 0

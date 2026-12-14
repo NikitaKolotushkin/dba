@@ -1,0 +1,31 @@
+
+TIME 2026-12-10T19:10:57.098010+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+  pid  | application_name | state  | wait_event_type |      wait_event      |         backend_type         
+-------+------------------+--------+-----------------+----------------------+------------------------------
+  3692 | psql             | active |                 |                      | client backend
+ 20464 |                  |        | Activity        | AutovacuumMain       | autovacuum launcher
+ 28512 |                  |        | Activity        | LogicalLauncherMain  | logical replication launcher
+ 28484 | pg_basebackup    | active | IPC             | CheckpointDone       | walsender
+ 23836 |                  |        | Activity        | IoWorkerMain         | io worker
+ 22900 |                  |        | Activity        | IoWorkerMain         | io worker
+ 17344 |                  |        | Activity        | IoWorkerMain         | io worker
+  4232 |                  |        | Activity        | BgwriterMain         | background writer
+ 26476 |                  |        | Activity        | WalWriterMain        | walwriter
+  7904 |                  |        | Activity        | ArchiverMain         | archiver
+ 13608 |                  |        | Timeout         | CheckpointWriteDelay | checkpointer
+(11 �����)
+
+  pid  |              phase               | backup_total | backup_streamed | tablespaces_total | tablespaces_streamed 
+-------+----------------------------------+--------------+-----------------+-------------------+----------------------
+ 28484 | waiting for checkpoint to finish |              |               0 |                 0 |                    0
+(1 ������)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:10:59.450984+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+CHECKPOINT
+
+EXIT 0

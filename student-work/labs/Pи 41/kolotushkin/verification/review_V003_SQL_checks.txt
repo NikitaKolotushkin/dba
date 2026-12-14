@@ -1,0 +1,36 @@
+
+TIME 2026-12-11T14:18:00.083715+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d k_v003_trial
+   code    | discount_pct | valid_until | is_active 
+-----------+--------------+-------------+-----------
+ SALE20    |        20.00 | 2024-10-01  | t
+ WELCOME10 |        10.00 | 2025-12-31  | t
+(2 rows)
+
+ incorrect_codes 
+-----------------
+               0
+(1 row)
+
+ data_type | is_nullable 
+-----------+-------------
+ integer   | YES
+(1 row)
+
+          conname          | convalidated |                  pg_get_constraintdef                  
+---------------------------+--------------+--------------------------------------------------------
+ orders_promo_code_id_fkey | t            | FOREIGN KEY (promo_code_id) REFERENCES promo_codes(id)
+(1 row)
+
+ version |            script            | success 
+---------+------------------------------+---------
+ 003     | V003__create_promo_codes.sql | t
+(1 row)
+
+ orders_count 
+--------------
+       200000
+(1 row)
+
+
+EXIT 0

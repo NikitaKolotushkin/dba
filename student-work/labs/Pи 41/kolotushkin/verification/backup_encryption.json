@@ -1,0 +1,9 @@
+{
+  "algorithm": "AES-256-CBC + PBKDF2 200000",
+  "encrypted_file": "D:\\dba-work\\Ruzieva_DBA_20261207\\work\\kolotushkin\\backups\\encrypted\\eshop_final_delivery.dump.enc",
+  "encrypted_bytes": 12654160,
+  "encrypted_sha256": "5362cfd687c8b1b39d2dcb54665fbe27e9b77ed9df22ec8ad769f5ed45f644f0",
+  "decrypted_SHA256_matches_original": true,
+  "passphrase_location": "private local file outside publication",
+  "integrity_note": "CBC encryption does not replace authenticated storage; compare protected SHA-256 manifest"
+}

@@ -1,0 +1,42 @@
+
+TIME 2026-12-10T19:35:50.989847+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+SET
+ERROR:  permission denied for table customers
+
+EXIT 3
+
+TIME 2026-12-10T19:35:51.220747+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+SET
+ERROR:  permission denied for table products
+
+EXIT 3
+
+TIME 2026-12-10T19:35:51.474097+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+SET
+ERROR:  permission denied for table orders
+
+EXIT 3
+
+TIME 2026-12-10T19:35:51.876799+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+SET
+ERROR:  permission denied for table order_items
+
+EXIT 3
+
+TIME 2026-12-10T19:35:52.161274+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+SET
+ERROR:  permission denied for table audit_log
+
+EXIT 3
+
+TIME 2026-12-10T19:35:52.450986+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+SET
+ERROR:  permission denied for table price_history
+
+EXIT 3

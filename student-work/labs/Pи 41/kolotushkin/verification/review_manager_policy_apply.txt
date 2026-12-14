@@ -1,0 +1,25 @@
+
+TIME 2026-12-11T14:16:19.550757+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+BEGIN
+DROP POLICY
+CREATE POLICY
+DROP POLICY
+CREATE POLICY
+DROP POLICY
+CREATE POLICY
+DROP POLICY
+CREATE POLICY
+DROP POLICY
+CREATE POLICY
+DROP POLICY
+CREATE POLICY
+COMMIT
+NOTICE:  policy "manager_select" for relation "public.customers" does not exist, skipping
+NOTICE:  policy "manager_insert" for relation "public.customers" does not exist, skipping
+NOTICE:  policy "manager_update" for relation "public.customers" does not exist, skipping
+NOTICE:  policy "manager_select" for relation "public.orders" does not exist, skipping
+NOTICE:  policy "manager_insert" for relation "public.orders" does not exist, skipping
+NOTICE:  policy "manager_update" for relation "public.orders" does not exist, skipping
+
+EXIT 0

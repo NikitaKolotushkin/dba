@@ -1,0 +1,988 @@
+{
+  "time": "2026-12-11 16:19:40.07435+03",
+  "logs": [
+    {
+      "source_log": "D:\\dba-work\\Ruzieva_DBA_20261207\\work\\kolotushkin\\pgdata\\log\\postgresql-2026-12-10.log",
+      "bytes_complete": 415068,
+      "sha256": "b18f9b01ba13edbaa0540e81fb95e0dfd1f20fca44f1c643258d4106f034299e"
+    },
+    {
+      "source_log": "D:\\dba-work\\Ruzieva_DBA_20261207\\work\\kolotushkin\\pgdata\\log\\postgresql-2026-12-11.log",
+      "bytes_complete": 21028,
+      "sha256": "81ac2df2b3c777a74a54146e19f5889254288f1832ce8ed53c242f5049ef25c4"
+    }
+  ],
+  "threshold_ms": 500,
+  "SQL_execution_records": 120,
+  "by_database": {
+    "eshop": 74,
+    "postgres": 8,
+    "eshop_v004_error": 15,
+    "k_acceptance_restore": 9,
+    "k_v003_trial": 6,
+    "k_v003_target": 8
+  },
+  "excludes": "AUDIT, parse/bind-only timings, checkpoint/vacuum/background messages, continuation lines",
+  "records": [
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 53,
+      "timestamp": "2026-12-10 22:13:45 MSK",
+      "duration_ms": 3258.327,
+      "database": "eshop",
+      "record_sha256": "1b855bfdf1dd3739612d5501c7592e0b7493417bd1169f003e32abb3261d3ba0"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 58,
+      "timestamp": "2026-12-10 22:13:53 MSK",
+      "duration_ms": 705.694,
+      "database": "eshop",
+      "record_sha256": "317ab6863d4f20dd5751a0fee445fd646b4096f19537e2e846f46e4ad8abf208"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 73,
+      "timestamp": "2026-12-10 22:14:39 MSK",
+      "duration_ms": 5106.62,
+      "database": "eshop",
+      "record_sha256": "30428f9f0c1cdbddb41084d3bb513404a3224302dc6a67bfd72557fcdd7f7f05"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 101,
+      "timestamp": "2026-12-10 22:15:24 MSK",
+      "duration_ms": 44645.602,
+      "database": "eshop",
+      "record_sha256": "8c01348672184086c34bf360f510ae2ec1090176b9533c9a3a81d0c79d22293b"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 112,
+      "timestamp": "2026-12-10 22:15:25 MSK",
+      "duration_ms": 1755.11,
+      "database": "eshop",
+      "record_sha256": "f1bfb6374b5a368d12bc81fffbaf4fe8c4bf9b3d9c9fe5e54c972e8397ecee00"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 113,
+      "timestamp": "2026-12-10 22:15:27 MSK",
+      "duration_ms": 784.571,
+      "database": "eshop",
+      "record_sha256": "58212b39ec54ac65694a935178b241c2eda900246e7a6b9bf1dde694b8c035d0"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 114,
+      "timestamp": "2026-12-10 22:15:30 MSK",
+      "duration_ms": 2487.556,
+      "database": "eshop",
+      "record_sha256": "ca86f60f1f7142657a95c4530a02364b430947e559f8b99f2856f1bf7e453dde"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 119,
+      "timestamp": "2026-12-10 22:15:34 MSK",
+      "duration_ms": 1821.846,
+      "database": "eshop",
+      "record_sha256": "222e7f32e3b24bf9db36111c1dc40692bf2e57f13ddd18cdac0a30552ba62455"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 124,
+      "timestamp": "2026-12-10 22:15:35 MSK",
+      "duration_ms": 543.165,
+      "database": "eshop",
+      "record_sha256": "30daa2782a01b26bf22903d5fcf206f70c1e44ba7a98796687533e7de4994ba1"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 141,
+      "timestamp": "2026-12-10 22:15:47 MSK",
+      "duration_ms": 515.577,
+      "database": "eshop",
+      "record_sha256": "3270efa9d087d03413ca54759324da71bad42e01de55d0d4331a70cc81b87a4b"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 142,
+      "timestamp": "2026-12-10 22:15:52 MSK",
+      "duration_ms": 630.381,
+      "database": "eshop",
+      "record_sha256": "69e463136a1231a9b740b539c229796a5bd55d757ab4a38cb689b80868b17268"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 147,
+      "timestamp": "2026-12-10 22:15:53 MSK",
+      "duration_ms": 549.57,
+      "database": "eshop",
+      "record_sha256": "41d852dec6a47c48fadf1a396f58a04a7ac577e58c9c4399c348d061bcef81d8"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 152,
+      "timestamp": "2026-12-10 22:17:32 MSK",
+      "duration_ms": 13164.166,
+      "database": "eshop",
+      "record_sha256": "3c12c4cb1d913bae5717dc653cd51e7402a11e548649d3efc3268cdc88728ed6"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 162,
+      "timestamp": "2026-12-10 22:17:33 MSK",
+      "duration_ms": 592.953,
+      "database": "eshop",
+      "record_sha256": "a359e67ef852c37251e73696413414f18ff2c70d7bb1835e086450fe9a72aac4"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 163,
+      "timestamp": "2026-12-10 22:17:37 MSK",
+      "duration_ms": 603.939,
+      "database": "eshop",
+      "record_sha256": "b633cc6df3c7238a7248f6084880b45f9af08169ccb3ac33fc363b768461602d"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 164,
+      "timestamp": "2026-12-10 22:17:39 MSK",
+      "duration_ms": 1568.43,
+      "database": "eshop",
+      "record_sha256": "b7d7db0c45c538275f37ab66fafca0f9f2c2d13e8d8c55193df0ec26cf01ed0f"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 165,
+      "timestamp": "2026-12-10 22:17:40 MSK",
+      "duration_ms": 976.549,
+      "database": "eshop",
+      "record_sha256": "b28727bcd9c3af2ce7e2012825ce6bb0db85018e0fe1e967cf2974067aa1fb55"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 167,
+      "timestamp": "2026-12-10 22:19:46 MSK",
+      "duration_ms": 1522.768,
+      "database": "eshop",
+      "record_sha256": "fac1210635590e9f566fc49d7267547ec721ed9cd590c5dfb0f9e1eee04f265d"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 190,
+      "timestamp": "2026-12-10 22:21:43 MSK",
+      "duration_ms": 672.858,
+      "database": "eshop",
+      "record_sha256": "f7e631365df987d358a237b2ad1825825243e6722a96eb03f36775db8f99c568"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 191,
+      "timestamp": "2026-12-10 22:21:43 MSK",
+      "duration_ms": 772.932,
+      "database": "eshop",
+      "record_sha256": "d0a108fb7906f1a2d72c0cd08c7266312028a92bbc41cfc08865b52537e6ef7f"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 192,
+      "timestamp": "2026-12-10 22:21:44 MSK",
+      "duration_ms": 1355.916,
+      "database": "eshop",
+      "record_sha256": "95adb39647fbbd11209df92e2c042dcc1c13d1a68d000bdedb3fd18e5386b21f"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 193,
+      "timestamp": "2026-12-10 22:21:48 MSK",
+      "duration_ms": 5125.955,
+      "database": "eshop",
+      "record_sha256": "c0f6f969ba4dfa0621dc53764329f56d59de9ee688b051b754862385d38d69af"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 194,
+      "timestamp": "2026-12-10 22:21:57 MSK",
+      "duration_ms": 14612.979,
+      "database": "eshop",
+      "record_sha256": "b6988044c12d4da06a9623910cb383faf35a75620e8a1f8849198afd56900441"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 195,
+      "timestamp": "2026-12-10 22:21:59 MSK",
+      "duration_ms": 16996.454,
+      "database": "eshop",
+      "record_sha256": "88b2c6fccf158224a55ea5653639bef5d36d6916c0cade6f030116728456c092"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 196,
+      "timestamp": "2026-12-10 22:21:59 MSK",
+      "duration_ms": 17001.482,
+      "database": "eshop",
+      "record_sha256": "35fa4c6d5a42a44f9bc53f153f291cc837babb35e3f0b67963d130ddd85df024"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 197,
+      "timestamp": "2026-12-10 22:22:11 MSK",
+      "duration_ms": 27028.956,
+      "database": "eshop",
+      "record_sha256": "1071a217cd4613206533683ec8fd3c9ec2ea3255923496872f398777c131b48c"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 198,
+      "timestamp": "2026-12-10 22:22:11 MSK",
+      "duration_ms": 11378.896,
+      "database": "eshop",
+      "record_sha256": "4d9f0d225ebf61f5186cdd81e5d6c26376741d7846bbf59d2ddd2e88ce069782"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 199,
+      "timestamp": "2026-12-10 22:22:11 MSK",
+      "duration_ms": 28618.946,
+      "database": "eshop",
+      "record_sha256": "d57ba361226f91b0d9ea95f79eeff43dfa980f81c2fcdf9ce598dec40362fa7c"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 200,
+      "timestamp": "2026-12-10 22:22:11 MSK",
+      "duration_ms": 28742.596,
+      "database": "eshop",
+      "record_sha256": "82bcd555bc7a6859188cb6124e662cae2e7a8e62f262df5504085988ba5d15c6"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 201,
+      "timestamp": "2026-12-10 22:22:11 MSK",
+      "duration_ms": 28763.737,
+      "database": "eshop",
+      "record_sha256": "7a7cbcc997f1c5e67986f9832a51199b7f98b1031c1e5c281e6dc6af4ba6bdb7"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 202,
+      "timestamp": "2026-12-10 22:22:11 MSK",
+      "duration_ms": 28852.848,
+      "database": "eshop",
+      "record_sha256": "44c37d4e65c1d52e8615865f093e8410390347ba085da88cd3d45b106abaaf08"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 203,
+      "timestamp": "2026-12-10 22:22:11 MSK",
+      "duration_ms": 28862.41,
+      "database": "eshop",
+      "record_sha256": "85a2ca6698627b3c80ee585393bbb06e5be3f21ade7af74ca42149fb966c8c6f"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 204,
+      "timestamp": "2026-12-10 22:22:11 MSK",
+      "duration_ms": 28853.24,
+      "database": "eshop",
+      "record_sha256": "6b7533b0354db52bace7b62edbc1917359c2178058f925ecf9fd892346a4f3b8"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 205,
+      "timestamp": "2026-12-10 22:22:11 MSK",
+      "duration_ms": 28912.771,
+      "database": "eshop",
+      "record_sha256": "5575663affc960671817efaa2e384c8815e3fa960eec54045c529acae5f1dcfe"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 206,
+      "timestamp": "2026-12-10 22:22:11 MSK",
+      "duration_ms": 28955.886,
+      "database": "eshop",
+      "record_sha256": "5d8964566436c9f88eb542e33dec4912359ee6bd3a10208060f850470bebb0c8"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 207,
+      "timestamp": "2026-12-10 22:22:11 MSK",
+      "duration_ms": 29051.982,
+      "database": "eshop",
+      "record_sha256": "7b6c4914f9e90492531d561307e09260f0d129930052585c2e4069c791f531f1"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 208,
+      "timestamp": "2026-12-10 22:22:11 MSK",
+      "duration_ms": 29077.556,
+      "database": "eshop",
+      "record_sha256": "714f00910dbae03576015558f95bb838cf3bdb4234de08a43b3f264cb807957a"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 209,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29157.538,
+      "database": "eshop",
+      "record_sha256": "5942ee4b8cedab6d1ba2bd32940952d5f7050343f46ba953f8587b9f225a9560"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 210,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29209.159,
+      "database": "eshop",
+      "record_sha256": "11a6288b759db221f3a333b495888ea505b7341a14fd6fe26a6fd799f41fa3f1"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 211,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29228.305,
+      "database": "eshop",
+      "record_sha256": "94be4581b7bc59a84f64158260e3fc227f2b82157077f03c18fbf41e4274dc48"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 212,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29261.067,
+      "database": "eshop",
+      "record_sha256": "f12aaed3e97851f988780d24db6f31c4133581bb366c49b9296bb6b10cbd394d"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 213,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29250.701,
+      "database": "eshop",
+      "record_sha256": "739be1b0fa23b65730738941f079e1ae2187f5c6f5f7f703c67e3a6dd8eee931"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 214,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29265.967,
+      "database": "eshop",
+      "record_sha256": "2977b0936d01d58087b3414ded90897d418932eef455f7e7094d0a895daa25ec"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 215,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29303.434,
+      "database": "eshop",
+      "record_sha256": "65e8ca4620dc40dafe5299fce25377b25b7c20b133aac6cfc6618e4ad4999c46"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 216,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29353.567,
+      "database": "eshop",
+      "record_sha256": "655123f73a1b49f321c8dd402c1f454f9525528c68a2f1062a90e7ae36cf84e6"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 217,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29400.332,
+      "database": "eshop",
+      "record_sha256": "d062abe98b5813a89033db4d09502cdd102c388c021cecb5622343da6b946b14"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 218,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29405.722,
+      "database": "eshop",
+      "record_sha256": "ea10ef20d32c46bac32836dac18b7a1aa966714ce1a8bad850fe060a58d59db3"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 219,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29416.864,
+      "database": "eshop",
+      "record_sha256": "a0148971d5ec0a61db18a3ab5644e226544d7dd46de82dfb9951a8fbb202609a"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 220,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29416.235,
+      "database": "eshop",
+      "record_sha256": "a86958de06b842f9e67304b2e2206ca13f26bc6f8c1c6250736b5737b34463e2"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 221,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29421.687,
+      "database": "eshop",
+      "record_sha256": "bd2a26abeca966ee055a2198b04267ebcffceed615ae11ec472ffef8da0241e1"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 222,
+      "timestamp": "2026-12-10 22:22:12 MSK",
+      "duration_ms": 29461.634,
+      "database": "eshop",
+      "record_sha256": "82c8c45406cca3f6b4081512ff31635316772301208faf0200c998cdaa15e47d"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 304,
+      "timestamp": "2026-12-10 22:23:44 MSK",
+      "duration_ms": 1791.176,
+      "database": "eshop",
+      "record_sha256": "69b729351a6ffc371e12bc0689fba7d5e709a07ffa11e6281aff2dba13d516b3"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 305,
+      "timestamp": "2026-12-10 22:23:45 MSK",
+      "duration_ms": 518.194,
+      "database": "eshop",
+      "record_sha256": "dd91fac5fde41fdaaa72c5c7b23d7bf44effe1bbbfcd070309b1c81c63d67853"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 364,
+      "timestamp": "2026-12-10 22:24:02 MSK",
+      "duration_ms": 794.699,
+      "database": "eshop",
+      "record_sha256": "88e2fa66352e3b2cdfc7631487b77b844e4e4d94bffad850b1065e5a4663f973"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 373,
+      "timestamp": "2026-12-10 22:24:25 MSK",
+      "duration_ms": 22505.826,
+      "database": "eshop",
+      "record_sha256": "143f9f789c60810cd2cb80714b7add1d23afac0b705a6679be17a1689c4fb664"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 378,
+      "timestamp": "2026-12-10 22:24:45 MSK",
+      "duration_ms": 20109.15,
+      "database": "eshop",
+      "record_sha256": "f89ef1e8aae186c4f626cc7c6842b2beb542c8e29a9d4293cda599e4d9eddd6a"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 381,
+      "timestamp": "2026-12-10 22:24:46 MSK",
+      "duration_ms": 762.79,
+      "database": "eshop",
+      "record_sha256": "56c383b6aa73031ecfb45bc713dc3bc26b35fa794fa1e2cf948d87eb7b321584"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 385,
+      "timestamp": "2026-12-10 22:24:54 MSK",
+      "duration_ms": 5220.287,
+      "database": "eshop",
+      "record_sha256": "a0cd7f088ab990e32709a63dad4c43efcaf17721b49546c7d153247709860a4a"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 387,
+      "timestamp": "2026-12-10 22:24:58 MSK",
+      "duration_ms": 2505.173,
+      "database": "eshop",
+      "record_sha256": "9922bde560dcc344ef51491962bb4872310b3f3c91b1f5cbe02814e3c7a9f1e1"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 483,
+      "timestamp": "2026-12-10 22:26:01 MSK",
+      "duration_ms": 4572.991,
+      "database": "eshop",
+      "record_sha256": "62e0ebad220fc0f63cb29f7705cec5240bfa30160535e950919674e8b0e2be8e"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 485,
+      "timestamp": "2026-12-10 22:26:04 MSK",
+      "duration_ms": 2145.447,
+      "database": "eshop",
+      "record_sha256": "0eee41200e657c016b5cab7c6c36d3c02b13e0f39bafee439692ee6c91f0e585"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 487,
+      "timestamp": "2026-12-10 22:26:56 MSK",
+      "duration_ms": 724.137,
+      "database": "postgres",
+      "record_sha256": "7dd4ba3f8f98fea2868aee1337daa04051afcaaeb200b745f24613c143550096"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1025,
+      "timestamp": "2026-12-10 22:28:40 MSK",
+      "duration_ms": 2761.851,
+      "database": "eshop",
+      "record_sha256": "af02bf023b315e7773b405fb79b606021ae42b672feca394df668edc0700ee79"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1027,
+      "timestamp": "2026-12-10 22:28:43 MSK",
+      "duration_ms": 1653.018,
+      "database": "eshop",
+      "record_sha256": "e464113cac9d73ab128e0132d1a10b9b8f8c745eaf8e59ac30d92a08f078a64c"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1029,
+      "timestamp": "2026-12-10 22:28:44 MSK",
+      "duration_ms": 568.562,
+      "database": "postgres",
+      "record_sha256": "6bb9c2c81acaa71a407ebecf38a8c3946e9fa02f9eff73ad359049922e173c66"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1210,
+      "timestamp": "2026-12-10 22:28:47 MSK",
+      "duration_ms": 1653.923,
+      "database": "eshop_v004_error",
+      "record_sha256": "0123d18f773c30d5280cda88ec62c0d0e0294db6cc76e286683f6a76dbdad1c7"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1214,
+      "timestamp": "2026-12-10 22:28:50 MSK",
+      "duration_ms": 2893.827,
+      "database": "eshop_v004_error",
+      "record_sha256": "734ed6e8ff6a0dfb10b87d0651651f5f779a5f636e72af68acb083e0dbb6d2a5"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1268,
+      "timestamp": "2026-12-10 22:28:57 MSK",
+      "duration_ms": 7377.336,
+      "database": "eshop_v004_error",
+      "record_sha256": "41760fabd5904486f1a2787067e8a03cc68528c3248a0015c2f619b9fbb3a903"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1275,
+      "timestamp": "2026-12-10 22:28:58 MSK",
+      "duration_ms": 1348.304,
+      "database": "eshop_v004_error",
+      "record_sha256": "1de019d32ce4f7071f4c563ab3772082bb871b4693b9d0bc09d35ff4d0506422"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1297,
+      "timestamp": "2026-12-10 22:28:59 MSK",
+      "duration_ms": 745.314,
+      "database": "eshop_v004_error",
+      "record_sha256": "c62fb783ba53bc22c5889cf12c2f40cf7d3cd746ae9f5e93c94a2c11353e47c6"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1302,
+      "timestamp": "2026-12-10 22:29:00 MSK",
+      "duration_ms": 682.594,
+      "database": "eshop_v004_error",
+      "record_sha256": "7047a8ac0ae3d5ddc93a095b4912fd4be4b806e691de52095163095ff5ae21d9"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1310,
+      "timestamp": "2026-12-10 22:29:02 MSK",
+      "duration_ms": 732.611,
+      "database": "eshop_v004_error",
+      "record_sha256": "71db151e97718852a7cd621af62837dca3abea55eb313715fba96760681c09cb"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1415,
+      "timestamp": "2026-12-10 22:31:10 MSK",
+      "duration_ms": 14080.618,
+      "database": "eshop",
+      "record_sha256": "39fd67357ca858f7e5a3005c675207d9592cf05952841f8703137b5a3dc16f69"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1441,
+      "timestamp": "2026-12-10 22:31:29 MSK",
+      "duration_ms": 1445.436,
+      "database": "eshop",
+      "record_sha256": "45587359b6a8a5127faf2ea62d5687ef92e2168474e2d1780930ed5744f31042"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1454,
+      "timestamp": "2026-12-10 22:32:00 MSK",
+      "duration_ms": 955.095,
+      "database": "eshop",
+      "record_sha256": "258e4b143c925effb2bb91d34f0f7b5a7b71cdee41f6df81d87f5f592b392565"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1532,
+      "timestamp": "2026-12-10 22:32:05 MSK",
+      "duration_ms": 3959.663,
+      "database": "eshop",
+      "record_sha256": "ef01c45d1e01f8a83e5657475f4f806b688005e7b656ba7e5d8e90117da59e6c"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1533,
+      "timestamp": "2026-12-10 22:32:08 MSK",
+      "duration_ms": 2543.017,
+      "database": "eshop",
+      "record_sha256": "13c00f060c20a3d4089ef1d55867014d579c992658ff94c1b8103d86aca39cdc"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1534,
+      "timestamp": "2026-12-10 22:32:25 MSK",
+      "duration_ms": 12228.811,
+      "database": "eshop",
+      "record_sha256": "111fe2ccf3b1dfb7bb2681991082f623009629b2f73bc31d4bd9c93aeaea3166"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1538,
+      "timestamp": "2026-12-10 22:32:53 MSK",
+      "duration_ms": 1982.589,
+      "database": "eshop",
+      "record_sha256": "f1925163532423ab0ca9448db22c30c8f20c5a29e1b6cfc647a93c1b7b3e2b96"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1540,
+      "timestamp": "2026-12-10 22:32:54 MSK",
+      "duration_ms": 908.326,
+      "database": "eshop",
+      "record_sha256": "0b24f139c16137f944306f3e0ae544af4e4d3377cc80e74bdaa6960457995c3d"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1552,
+      "timestamp": "2026-12-10 22:35:15 MSK",
+      "duration_ms": 8862.373,
+      "database": "eshop",
+      "record_sha256": "87cab236391880393e48c066ec311284a12cce57485c58ead375eff7e5f5c15a"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1554,
+      "timestamp": "2026-12-10 22:35:19 MSK",
+      "duration_ms": 3725.357,
+      "database": "postgres",
+      "record_sha256": "a4a762629a77a27cc856f629231a6ae97d18162c188bef079c0d00f6fc951be0"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1738,
+      "timestamp": "2026-12-10 22:35:23 MSK",
+      "duration_ms": 2101.271,
+      "database": "k_acceptance_restore",
+      "record_sha256": "e72e6ccc9259cbb3abe04da0ed0036550e51c87ecf924dca88f48b3bd4a364c4"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1741,
+      "timestamp": "2026-12-10 22:35:29 MSK",
+      "duration_ms": 6541.49,
+      "database": "k_acceptance_restore",
+      "record_sha256": "9bb1a6746298daa655ef525258a8926243b38fdc5127d45c7d92f6774cd8ef9c"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1778,
+      "timestamp": "2026-12-10 22:35:31 MSK",
+      "duration_ms": 1612.079,
+      "database": "k_acceptance_restore",
+      "record_sha256": "80d0dd2a483d91b0dff2005c610c3d9686f87d7f094d723363db74f1f4347068"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1797,
+      "timestamp": "2026-12-10 22:35:32 MSK",
+      "duration_ms": 662.745,
+      "database": "k_acceptance_restore",
+      "record_sha256": "1da822f2a90421858fd86d5c94f6d82a05000262862bd3f5dcfaf0b42c9aba89"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1802,
+      "timestamp": "2026-12-10 22:35:33 MSK",
+      "duration_ms": 888.672,
+      "database": "k_acceptance_restore",
+      "record_sha256": "d6dfbfd8fc8261d740937f9bd213e9cf92f29efbcde6ba96d608947e126dd74e"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1810,
+      "timestamp": "2026-12-10 22:35:35 MSK",
+      "duration_ms": 1452.95,
+      "database": "k_acceptance_restore",
+      "record_sha256": "5c5dded4be33e94bb6e05c5b075bf24f822ec9a6db02a5db92da2a234339e587"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1815,
+      "timestamp": "2026-12-10 22:35:37 MSK",
+      "duration_ms": 1876.51,
+      "database": "k_acceptance_restore",
+      "record_sha256": "dbaecdab5cc27066f6afa91eb332eb89e5e30adb9789afa6d1f2864ec6ca2f24"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1822,
+      "timestamp": "2026-12-10 22:35:40 MSK",
+      "duration_ms": 2577.884,
+      "database": "k_acceptance_restore",
+      "record_sha256": "e52fd2f6cb171de10c66b771d9692ec8b3c1d4f057f870932187bbe949b44f5c"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1897,
+      "timestamp": "2026-12-10 22:35:49 MSK",
+      "duration_ms": 7494.922,
+      "database": "k_acceptance_restore",
+      "record_sha256": "8d932f4a3f7a542c0530a33c6a3e1122c559e1da2af5585eb7237f8821aa3ea9"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 1954,
+      "timestamp": "2026-12-10 22:48:34 MSK",
+      "duration_ms": 710.983,
+      "database": "eshop_v004_error",
+      "record_sha256": "c7ffa7fe4cd1650bfed6fdb588790274615194f0306c3c3d84bf29b5d3ed6963"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2020,
+      "timestamp": "2026-12-10 22:48:36 MSK",
+      "duration_ms": 602.735,
+      "database": "eshop_v004_error",
+      "record_sha256": "1e6055a6ed89dc66118edeb3fa96b225321526d5477519d8f5d5f3595bd61f29"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2026,
+      "timestamp": "2026-12-10 22:48:36 MSK",
+      "duration_ms": 606.237,
+      "database": "eshop_v004_error",
+      "record_sha256": "d63e3ef1dfc984781c528684440eb2be70b9a8eb3729e021732b54eaab640045"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2032,
+      "timestamp": "2026-12-10 22:48:36 MSK",
+      "duration_ms": 562.0,
+      "database": "eshop_v004_error",
+      "record_sha256": "253cccde9ffb611c9b04e3296f18cf49a28c8b5a289f848aad9cc15e0cf97d43"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2129,
+      "timestamp": "2026-12-10 22:48:38 MSK",
+      "duration_ms": 1062.868,
+      "database": "eshop_v004_error",
+      "record_sha256": "978eee0ed9af3521224d21b2202bfede1cb098f5edd920937e7d60b381a4d916"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2143,
+      "timestamp": "2026-12-10 22:49:02 MSK",
+      "duration_ms": 2223.482,
+      "database": "postgres",
+      "record_sha256": "a9c4001b17b5d73614b52397d8e0f30ee114e5766f6a695dcf2a27856b3e67fd"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2285,
+      "timestamp": "2026-12-10 22:52:14 MSK",
+      "duration_ms": 748.03,
+      "database": "eshop_v004_error",
+      "record_sha256": "4ab4dfa2f6f80598ced8e106118be56f88b06514509ecf9a26d1d2a8ab9a4943"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2291,
+      "timestamp": "2026-12-10 22:52:14 MSK",
+      "duration_ms": 730.5,
+      "database": "eshop_v004_error",
+      "record_sha256": "f1cab035f4c5be46d12f0da8acef39daa036fa34b9b84df918979c1415b95acd"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2297,
+      "timestamp": "2026-12-10 22:52:14 MSK",
+      "duration_ms": 789.846,
+      "database": "eshop_v004_error",
+      "record_sha256": "981d7ad9d2ab71f1d011b1f3d7486f0793f523d8adfde2166c58cf8b21ff7053"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2309,
+      "timestamp": "2026-12-10 22:57:25 MSK",
+      "duration_ms": 796.68,
+      "database": "postgres",
+      "record_sha256": "406a5ddeefe1bb76a99f6c3ee701ee9672b0eadc8e17f93eccfb731b3e850213"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2460,
+      "timestamp": "2026-12-10 22:57:28 MSK",
+      "duration_ms": 2114.506,
+      "database": "k_v003_trial",
+      "record_sha256": "4788525455992cbaf237665efd785c3d076a3a228dda781be1d050ce44ba2e75"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2463,
+      "timestamp": "2026-12-10 22:57:31 MSK",
+      "duration_ms": 2347.185,
+      "database": "k_v003_trial",
+      "record_sha256": "a4c1acf37485668d910b2227a4a0c6d430b8852f320f8274a028091013fb3988"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2508,
+      "timestamp": "2026-12-10 22:57:35 MSK",
+      "duration_ms": 4243.342,
+      "database": "k_v003_trial",
+      "record_sha256": "52074266b10f1211f1dc446f564fcb09895a3d265da4a49ac4917b17e9ccd5b0"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2523,
+      "timestamp": "2026-12-10 22:57:36 MSK",
+      "duration_ms": 601.238,
+      "database": "k_v003_trial",
+      "record_sha256": "085a948ca8944fb53df6a2e0888f63f6804ee802b3b0f28a0b8edcc6d6b03de2"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2528,
+      "timestamp": "2026-12-10 22:57:37 MSK",
+      "duration_ms": 555.234,
+      "database": "k_v003_trial",
+      "record_sha256": "2db02628d1b7608e7380d744b73f9c0b619d22b421ca1b0fb3fe40eed25053e0"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2536,
+      "timestamp": "2026-12-10 22:57:38 MSK",
+      "duration_ms": 881.707,
+      "database": "k_v003_trial",
+      "record_sha256": "07470704a355cd126d57c5e7277910d95c6a46238d77e5d35232e4fefd1e0b45"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2600,
+      "timestamp": "2026-12-10 22:57:40 MSK",
+      "duration_ms": 945.862,
+      "database": "postgres",
+      "record_sha256": "d6aa8c3d8f929d67d502b63a1f6cf6f5e26ba51bcaa8d99fc4761e559e7aa06b"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2751,
+      "timestamp": "2026-12-10 22:57:43 MSK",
+      "duration_ms": 1925.449,
+      "database": "k_v003_target",
+      "record_sha256": "6b929a1a2e2a5fecd6e22874ec3aabe2e5c1038e1523069bf524e1f5cb8ca90d"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2754,
+      "timestamp": "2026-12-10 22:57:47 MSK",
+      "duration_ms": 3423.414,
+      "database": "k_v003_target",
+      "record_sha256": "99fee5c2bf9d6c5ab9e54d06026f31ba1976881a2b6df3000247ec03063ae93d"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2793,
+      "timestamp": "2026-12-10 22:57:48 MSK",
+      "duration_ms": 1473.721,
+      "database": "k_v003_target",
+      "record_sha256": "db3865adc3913212f9895650a9f75fd6ce7d5e23c97451b593ca63f1fceb949b"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2808,
+      "timestamp": "2026-12-10 22:57:49 MSK",
+      "duration_ms": 513.844,
+      "database": "k_v003_target",
+      "record_sha256": "fffcf71acd994dbebc2573c819de76c42060fc4ecec1db92c216c57c5b78d3c9"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2813,
+      "timestamp": "2026-12-10 22:57:50 MSK",
+      "duration_ms": 590.618,
+      "database": "k_v003_target",
+      "record_sha256": "c91643830ae816e377bda774f00fdac1d8617ca1f6acae90f4225f8c05916b8f"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 2821,
+      "timestamp": "2026-12-10 22:57:51 MSK",
+      "duration_ms": 631.227,
+      "database": "k_v003_target",
+      "record_sha256": "f98c337792022af9b0d9c61f344dd8d95d89a8dfe1eafea7cef2eabfb041f091"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 3139,
+      "timestamp": "2026-12-10 22:59:31 MSK",
+      "duration_ms": 3594.856,
+      "database": "k_v003_target",
+      "record_sha256": "2f45648190bf58d16145ab11fe9aba55ee51b4ffb59f898677114172c502ee23"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 3141,
+      "timestamp": "2026-12-10 22:59:33 MSK",
+      "duration_ms": 1472.586,
+      "database": "k_v003_target",
+      "record_sha256": "13b7b41f344dce81473d377f9c1dc84adf2e13164f5df2ef07505221706a7804"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 3146,
+      "timestamp": "2026-12-10 23:00:12 MSK",
+      "duration_ms": 4753.943,
+      "database": "postgres",
+      "record_sha256": "0df2eb89b5716521e612fceead89fe08e299fff2b3f69e2a57582f1af987e7c2"
+    },
+    {
+      "log": "postgresql-2026-12-10.log",
+      "line": 3151,
+      "timestamp": "2026-12-10 23:01:21 MSK",
+      "duration_ms": 937.943,
+      "database": "postgres",
+      "record_sha256": "f2790e58a37111ad0164fcbbbbfd8787885404ac59a58fc58d9e8ebf4ecabdc4"
+    },
+    {
+      "log": "postgresql-2026-12-11.log",
+      "line": 181,
+      "timestamp": "2026-12-11 16:19:34 MSK",
+      "duration_ms": 3248.955,
+      "database": "eshop",
+      "record_sha256": "44eaa9fb72195666260ff4456bf1f5ce86d097d32aeac11c8a695fb3f5eb1ac3"
+    },
+    {
+      "log": "postgresql-2026-12-11.log",
+      "line": 183,
+      "timestamp": "2026-12-11 16:19:36 MSK",
+      "duration_ms": 1813.128,
+      "database": "eshop",
+      "record_sha256": "c6b5c3fa2260416ca89720591e1230e6373377266571c4cde0e1a370cfb44699"
+    }
+  ]
+}

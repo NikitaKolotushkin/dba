@@ -1,0 +1,284 @@
+[
+  {
+    "mode": "transaction",
+    "port": "6433",
+    "started_UTC": "2026-12-11T14:16:54.397315+00:00",
+    "finished_UTC": "2026-12-11T14:17:25.345212+00:00",
+    "exit": 0,
+    "stdout": "pgbench (18.7)\ntransaction type: D:\\dba-work\\Ruzieva_DBA_20261207\\work\\kolotushkin\\outputs\\Kolotushkin_DBA\\reports\\lab_07\\select.sql\nscaling factor: 1\nquery mode: simple\nnumber of clients: 50\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 30 s\nnumber of transactions actually processed: 40559\nnumber of failed transactions: 0 (0.000%)\nlatency average = 36.696 ms\ninitial connection time = 395.070 ms\ntps = 1362.555906 (without initial connection time)\n",
+    "samples": [
+      {
+        "before_UTC": "2026-12-11T14:16:54.503802+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:16:54.778423+03:00",
+            "application_name": "psql",
+            "state": "idle",
+            "backends": 1
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,37,0,0,0,0,0,0,2,0,0,0,0,0,transaction,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:16:54.946922+00:00",
+        "pgbench_alive_after_sample": true
+      },
+      {
+        "before_UTC": "2026-12-11T14:16:55.454988+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:16:56.929109+03:00",
+            "application_name": "k_review_transaction",
+            "state": "active",
+            "backends": 4
+          },
+          {
+            "observed_at": "2026-12-11T17:16:56.929158+03:00",
+            "application_name": "k_review_transaction",
+            "state": "idle",
+            "backends": 4
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,12,38,0,0,10,0,0,0,0,0,0,0,44672,transaction,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:17:01.432256+00:00",
+        "pgbench_alive_after_sample": true
+      },
+      {
+        "before_UTC": "2026-12-11T14:17:02.118577+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:17:08.769972+03:00",
+            "application_name": "k_review_transaction",
+            "state": "active",
+            "backends": 10
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,10,40,0,0,10,0,0,0,0,0,0,0,28382,transaction,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:17:11.133103+00:00",
+        "pgbench_alive_after_sample": true
+      },
+      {
+        "before_UTC": "2026-12-11T14:17:12.040268+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:17:14.971033+03:00",
+            "application_name": "k_review_transaction",
+            "state": "active",
+            "backends": 10
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,12,38,0,0,10,0,0,0,0,0,0,0,34029,transaction,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:17:18.323969+00:00",
+        "pgbench_alive_after_sample": true
+      },
+      {
+        "before_UTC": "2026-12-11T14:17:19.159204+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:17:23.474478+03:00",
+            "application_name": "k_review_transaction",
+            "state": "active",
+            "backends": 9
+          },
+          {
+            "observed_at": "2026-12-11T17:17:23.47452+03:00",
+            "application_name": "k_review_transaction",
+            "state": "idle",
+            "backends": 1
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,0,0,0,0,0,0,0,10,0,0,0,0,0,transaction,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:17:24.842420+00:00",
+        "pgbench_alive_after_sample": false
+      }
+    ]
+  },
+  {
+    "mode": "direct",
+    "port": "55433",
+    "started_UTC": "2026-12-11T14:17:25.592641+00:00",
+    "finished_UTC": "2026-12-11T14:17:56.817461+00:00",
+    "exit": 0,
+    "stdout": "pgbench (18.7)\ntransaction type: D:\\dba-work\\Ruzieva_DBA_20261207\\work\\kolotushkin\\outputs\\Kolotushkin_DBA\\reports\\lab_07\\select.sql\nscaling factor: 1\nquery mode: simple\nnumber of clients: 50\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 30 s\nnumber of transactions actually processed: 31564\nnumber of failed transactions: 0 (0.000%)\nlatency average = 44.648 ms\ninitial connection time = 1971.954 ms\ntps = 1119.867274 (without initial connection time)\n",
+    "samples": [
+      {
+        "before_UTC": "2026-12-11T14:17:25.603086+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:17:25.813881+03:00",
+            "application_name": "k_review_transaction",
+            "state": "idle",
+            "backends": 10
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,0,0,0,0,0,0,0,10,0,0,0,0,0,transaction,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:17:26.012709+00:00",
+        "pgbench_alive_after_sample": true
+      },
+      {
+        "before_UTC": "2026-12-11T14:17:26.513611+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:17:26.790645+03:00",
+            "application_name": "k_review_direct",
+            "state": "idle",
+            "backends": 26
+          },
+          {
+            "observed_at": "2026-12-11T17:17:26.790698+03:00",
+            "application_name": "k_review_transaction",
+            "state": "idle",
+            "backends": 10
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,0,0,0,0,0,0,0,10,0,0,0,0,0,transaction,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:17:26.972710+00:00",
+        "pgbench_alive_after_sample": true
+      },
+      {
+        "before_UTC": "2026-12-11T14:17:27.474940+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:17:27.836241+03:00",
+            "application_name": "k_review_direct",
+            "state": "active",
+            "backends": 47
+          },
+          {
+            "observed_at": "2026-12-11T17:17:27.836275+03:00",
+            "application_name": "k_review_direct",
+            "state": "idle",
+            "backends": 3
+          },
+          {
+            "observed_at": "2026-12-11T17:17:27.836291+03:00",
+            "application_name": "k_review_transaction",
+            "state": "idle",
+            "backends": 10
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,0,0,0,0,0,0,0,10,0,0,0,0,0,transaction,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:17:30.661822+00:00",
+        "pgbench_alive_after_sample": true
+      },
+      {
+        "before_UTC": "2026-12-11T14:17:31.324202+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:17:37.156925+03:00",
+            "application_name": "k_review_direct",
+            "state": "active",
+            "backends": 50
+          },
+          {
+            "observed_at": "2026-12-11T17:17:37.156955+03:00",
+            "application_name": "k_review_transaction",
+            "state": "idle",
+            "backends": 10
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,0,0,0,0,0,0,0,10,0,0,0,0,0,transaction,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:17:43.019060+00:00",
+        "pgbench_alive_after_sample": true
+      },
+      {
+        "before_UTC": "2026-12-11T14:17:43.923250+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:17:56.09972+03:00",
+            "application_name": "k_review_transaction",
+            "state": "idle",
+            "backends": 10
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,0,0,0,0,0,0,0,0,10,0,0,0,0,transaction,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:17:56.316251+00:00",
+        "pgbench_alive_after_sample": false
+      }
+    ]
+  },
+  {
+    "mode": "session",
+    "port": "6433",
+    "started_UTC": "2026-12-11T14:17:56.967335+00:00",
+    "finished_UTC": "2026-12-11T14:18:28.036748+00:00",
+    "exit": 0,
+    "stdout": "pgbench (18.7)\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\nNOTICE:  No server connection available in postgres backend, client being queued\ntransaction type: D:\\dba-work\\Ruzieva_DBA_20261207\\work\\kolotushkin\\outputs\\Kolotushkin_DBA\\reports\\lab_07\\select.sql\nscaling factor: 1\nquery mode: simple\nnumber of clients: 50\nnumber of threads: 4\nmaximum number of tries: 1\nduration: 30 s\nnumber of transactions actually processed: 35327\nnumber of failed transactions: 0 (0.000%)\nlatency average = 42.121 ms\ninitial connection time = 420.574 ms\ntps = 1187.043308 (without initial connection time)\n",
+    "samples": [
+      {
+        "before_UTC": "2026-12-11T14:17:56.975749+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:17:57.232414+03:00",
+            "application_name": "k_review_transaction",
+            "state": "idle",
+            "backends": 10
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,38,0,0,0,0,0,0,0,10,0,0,0,0,session,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:17:57.438315+00:00",
+        "pgbench_alive_after_sample": true
+      },
+      {
+        "before_UTC": "2026-12-11T14:17:58.042430+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:18:02.030741+03:00",
+            "application_name": "k_review_session",
+            "state": "active",
+            "backends": 10
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,10,40,0,0,10,0,0,0,0,0,1,6,56654,session,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:18:04.253768+00:00",
+        "pgbench_alive_after_sample": true
+      },
+      {
+        "before_UTC": "2026-12-11T14:18:04.979583+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:18:09.328001+03:00",
+            "application_name": "k_review_session",
+            "state": "active",
+            "backends": 11
+          },
+          {
+            "observed_at": "2026-12-11T17:18:09.32803+03:00",
+            "application_name": "k_review_session",
+            "state": "idle",
+            "backends": 1
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,14,36,0,0,14,0,0,0,0,0,1,15,829341,session,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:18:13.439966+00:00",
+        "pgbench_alive_after_sample": true
+      },
+      {
+        "before_UTC": "2026-12-11T14:18:14.336051+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:18:19.936485+03:00",
+            "application_name": "k_review_session",
+            "state": "active",
+            "backends": 15
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,15,35,0,0,15,0,0,0,0,0,0,27,729886,session,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:18:25.778719+00:00",
+        "pgbench_alive_after_sample": true
+      },
+      {
+        "before_UTC": "2026-12-11T14:18:27.105695+00:00",
+        "activity": [
+          {
+            "observed_at": "2026-12-11T17:18:27.398075+03:00",
+            "application_name": "",
+            "state": "idle",
+            "backends": 15
+          }
+        ],
+        "pools_csv": "database,user,cl_active,cl_waiting,cl_active_cancel_req,cl_waiting_cancel_req,sv_active,sv_active_cancel,sv_being_canceled,sv_idle,sv_used,sv_tested,sv_login,maxwait,maxwait_us,pool_mode,load_balance_hosts\neshop,app_backend,0,0,0,0,0,0,0,15,0,0,0,0,0,session,\npgbouncer,pgbouncer,1,0,0,0,0,0,0,0,0,0,0,0,0,statement,\n",
+        "after_UTC": "2026-12-11T14:18:27.535243+00:00",
+        "pgbench_alive_after_sample": false
+      }
+    ]
+  }
+]

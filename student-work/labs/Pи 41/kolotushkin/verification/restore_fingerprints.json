@@ -1,0 +1,100 @@
+{
+  "time": "2026-12-10 22:35:49.614141+03",
+  "source": "eshop",
+  "restored": "k_acceptance_restore",
+  "all_9_equal": true,
+  "source_tables": [
+    {
+      "table_name": "audit_log",
+      "rows": 0,
+      "digest": null
+    },
+    {
+      "table_name": "categories",
+      "rows": 3,
+      "digest": "3dcd883d434b14cd3a5632f769ef9810"
+    },
+    {
+      "table_name": "customers",
+      "rows": 20000,
+      "digest": "dda0fc40653e199486cbc060ae825068"
+    },
+    {
+      "table_name": "flyway_schema_history",
+      "rows": 9,
+      "digest": "c8c3bba9ca0c873c9d88135d296d61fa"
+    },
+    {
+      "table_name": "order_items",
+      "rows": 600000,
+      "digest": "ff4e020c5138aea0c19560c26e7cc451"
+    },
+    {
+      "table_name": "orders",
+      "rows": 200000,
+      "digest": "bb2764d5a74255f342631ee3b04694c5"
+    },
+    {
+      "table_name": "price_history",
+      "rows": 0,
+      "digest": null
+    },
+    {
+      "table_name": "products",
+      "rows": 1000,
+      "digest": "9b4564f5f1bbaaad781c651efee11549"
+    },
+    {
+      "table_name": "promo_codes",
+      "rows": 2,
+      "digest": "10c0f78e85ca272e6034fac3796ea7c7"
+    }
+  ],
+  "restored_tables": [
+    {
+      "table_name": "audit_log",
+      "rows": 0,
+      "digest": null
+    },
+    {
+      "table_name": "categories",
+      "rows": 3,
+      "digest": "3dcd883d434b14cd3a5632f769ef9810"
+    },
+    {
+      "table_name": "customers",
+      "rows": 20000,
+      "digest": "dda0fc40653e199486cbc060ae825068"
+    },
+    {
+      "table_name": "flyway_schema_history",
+      "rows": 9,
+      "digest": "c8c3bba9ca0c873c9d88135d296d61fa"
+    },
+    {
+      "table_name": "order_items",
+      "rows": 600000,
+      "digest": "ff4e020c5138aea0c19560c26e7cc451"
+    },
+    {
+      "table_name": "orders",
+      "rows": 200000,
+      "digest": "bb2764d5a74255f342631ee3b04694c5"
+    },
+    {
+      "table_name": "price_history",
+      "rows": 0,
+      "digest": null
+    },
+    {
+      "table_name": "products",
+      "rows": 1000,
+      "digest": "9b4564f5f1bbaaad781c651efee11549"
+    },
+    {
+      "table_name": "promo_codes",
+      "rows": 2,
+      "digest": "10c0f78e85ca272e6034fac3796ea7c7"
+    }
+  ]
+}

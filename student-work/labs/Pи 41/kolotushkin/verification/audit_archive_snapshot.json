@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-11 17:20:11.90816+03",
+  "private_destination": "D:\\dba-work\\Ruzieva_DBA_20261207\\work\\kolotushkin\\private\\log_archive\\2026-12-11",
+  "files": [
+    {
+      "name": "postgresql-2026-12-10.log",
+      "bytes": 415068,
+      "sha256": "b18f9b01ba13edbaa0540e81fb95e0dfd1f20fca44f1c643258d4106f034299e"
+    },
+    {
+      "name": "postgresql-2026-12-11.log",
+      "bytes": 25176160,
+      "sha256": "e4ba97591e107b956493f664eeb676529ff0e32cbcad9539b7b8986996cdf840"
+    }
+  ],
+  "retention_policy_days": 365,
+  "elapsed_year_verified": false
+}

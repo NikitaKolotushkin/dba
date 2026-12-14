@@ -1,0 +1,19 @@
+
+TIME 2026-12-11T14:21:16.047873+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ tablename |     policyname      |      roles       |  cmd   |                             qual                             |                         with_check                          
+-----------+---------------------+------------------+--------+--------------------------------------------------------------+-------------------------------------------------------------
+ customers | customers_by_region | {eshop_readonly} | SELECT | (region = current_setting('app.current_region'::text, true)) | 
+ customers | manager_insert      | {eshop_manager}  | INSERT |                                                              | true
+ customers | manager_select      | {eshop_manager}  | SELECT | true                                                         | 
+ customers | manager_update      | {eshop_manager}  | UPDATE | true                                                         | true
+ orders    | app_active_orders   | {eshop_app}      | SELECT | (status = ANY (ARRAY['pending'::text, 'processing'::text]))  | 
+ orders    | app_insert_orders   | {eshop_app}      | INSERT |                                                              | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ orders    | app_update_orders   | {eshop_app}      | UPDATE | (status = ANY (ARRAY['pending'::text, 'processing'::text]))  | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ orders    | manager_insert      | {eshop_manager}  | INSERT |                                                              | true
+ orders    | manager_select      | {eshop_manager}  | SELECT | true                                                         | 
+ orders    | manager_update      | {eshop_manager}  | UPDATE | true                                                         | true
+(10 rows)
+
+
+EXIT 0

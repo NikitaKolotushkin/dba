@@ -1,0 +1,15 @@
+
+TIME 2026-12-10T19:35:53.044008+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ current_user | visible_orders | forbidden_rows 
+--------------+----------------+----------------
+ app_backend  |           9833 |              0
+(1 row)
+
+ ssl | version |         cipher         
+-----+---------+------------------------
+ t   | TLSv1.3 | TLS_AES_256_GCM_SHA384
+(1 row)
+
+
+EXIT 0

@@ -1,0 +1,5 @@
+
+TIME 2026-12-11T14:16:28.686379+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_dump.exe -w --schema-only -d eshop -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\outputs\Kolotushkin_DBA\reports\lab_10\eshop_final_schema.sql
+
+EXIT 0

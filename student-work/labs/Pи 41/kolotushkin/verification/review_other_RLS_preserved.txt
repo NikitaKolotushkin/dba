@@ -1,0 +1,19 @@
+
+TIME 2026-12-11T14:16:27.153135+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+SET
+SET
+ count 
+-------
+  1007
+(1 row)
+
+RESET
+SET
+ count | forbidden 
+-------+-----------
+  9833 |         0
+(1 row)
+
+
+EXIT 0

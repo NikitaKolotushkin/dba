@@ -1,0 +1,33 @@
+
+TIME 2026-12-11T13:22:01.502867+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+CREATE DATABASE
+
+EXIT 0
+
+TIME 2026-12-11T13:22:20.364594+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_restore.exe -w --exit-on-error -d k_delivery_restore_20261211 D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_final_delivery.dump
+
+EXIT 0
+
+TIME 2026-12-11T13:27:00.087982+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+CREATE DATABASE
+
+EXIT 0
+
+TIME 2026-12-11T13:27:19.572517+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_restore.exe -w --exit-on-error -d k_delivery_verified_20261211 D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_final_delivery.dump
+
+EXIT 0
+
+TIME 2026-12-11T14:19:12.353111+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+CREATE DATABASE
+
+EXIT 0
+
+TIME 2026-12-11T14:19:28.501450+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_restore.exe -w --exit-on-error -d k_review_final_20261211 D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_final_delivery.dump
+
+EXIT 0

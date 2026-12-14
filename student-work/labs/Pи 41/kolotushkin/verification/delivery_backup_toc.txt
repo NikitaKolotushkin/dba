@@ -1,0 +1,396 @@
+
+TIME 2026-12-11T13:21:39.636439+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_restore.exe --list D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_final_delivery.dump
+;
+; Archive created at 2026-12-11 16:21:29
+;     dbname: eshop
+;     TOC Entries: 114
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 18.7
+;     Dumped by pg_dump version: 18.7
+;
+;
+; Selected TOC Entries:
+;
+5096; 0 0 ACL - SCHEMA public pg_database_owner
+4; 3079 17275 EXTENSION - pg_stat_statements 
+5097; 0 0 COMMENT - EXTENSION pg_stat_statements 
+2; 3079 17343 EXTENSION - pgaudit 
+5098; 0 0 COMMENT - EXTENSION pgaudit 
+3; 3079 17362 EXTENSION - pgcrypto 
+5099; 0 0 COMMENT - EXTENSION pgcrypto 
+222; 1259 17136 TABLE public audit_log postgres
+5100; 0 0 ACL public TABLE audit_log postgres
+223; 1259 17143 SEQUENCE public audit_log_id_seq postgres
+5101; 0 0 SEQUENCE OWNED BY public audit_log_id_seq postgres
+5102; 0 0 ACL public SEQUENCE audit_log_id_seq postgres
+238; 1259 17419 TABLE public categories postgres
+5103; 0 0 COMMENT public TABLE categories postgres
+5104; 0 0 ACL public TABLE categories postgres
+237; 1259 17418 SEQUENCE public categories_id_seq postgres
+5105; 0 0 SEQUENCE OWNED BY public categories_id_seq postgres
+224; 1259 17144 TABLE public customers postgres
+5106; 0 0 ACL public TABLE customers postgres
+225; 1259 17154 SEQUENCE public customers_id_seq postgres
+5107; 0 0 SEQUENCE OWNED BY public customers_id_seq postgres
+5108; 0 0 ACL public SEQUENCE customers_id_seq postgres
+236; 1259 17401 TABLE public flyway_schema_history postgres
+5109; 0 0 ACL public TABLE flyway_schema_history postgres
+226; 1259 17155 TABLE public order_items postgres
+5110; 0 0 ACL public TABLE order_items postgres
+227; 1259 17165 SEQUENCE public order_items_id_seq postgres
+5111; 0 0 SEQUENCE OWNED BY public order_items_id_seq postgres
+5112; 0 0 ACL public SEQUENCE order_items_id_seq postgres
+228; 1259 17166 TABLE public orders postgres
+5113; 0 0 ACL public TABLE orders postgres
+229; 1259 17179 SEQUENCE public orders_id_seq postgres
+5114; 0 0 SEQUENCE OWNED BY public orders_id_seq postgres
+5115; 0 0 ACL public SEQUENCE orders_id_seq postgres
+241; 1259 17668 VIEW public orders_summary postgres
+5116; 0 0 ACL public TABLE orders_summary postgres
+230; 1259 17180 TABLE public price_history postgres
+5117; 0 0 ACL public TABLE price_history postgres
+231; 1259 17185 SEQUENCE public price_history_id_seq postgres
+5118; 0 0 SEQUENCE OWNED BY public price_history_id_seq postgres
+5119; 0 0 ACL public SEQUENCE price_history_id_seq postgres
+232; 1259 17186 TABLE public products postgres
+5120; 0 0 ACL public TABLE products postgres
+233; 1259 17199 SEQUENCE public products_id_seq postgres
+5121; 0 0 SEQUENCE OWNED BY public products_id_seq postgres
+5122; 0 0 ACL public SEQUENCE products_id_seq postgres
+240; 1259 17647 TABLE public promo_codes postgres
+5123; 0 0 ACL public TABLE promo_codes postgres
+239; 1259 17646 SEQUENCE public promo_codes_id_seq postgres
+5124; 0 0 SEQUENCE OWNED BY public promo_codes_id_seq postgres
+4852; 2604 17200 DEFAULT public audit_log id postgres
+4868; 2604 17422 DEFAULT public categories id postgres
+4854; 2604 17201 DEFAULT public customers id postgres
+4857; 2604 17202 DEFAULT public order_items id postgres
+4858; 2604 17203 DEFAULT public orders id postgres
+4862; 2604 17204 DEFAULT public price_history id postgres
+4864; 2604 17205 DEFAULT public products id postgres
+4869; 2604 17650 DEFAULT public promo_codes id postgres
+5073; 0 17136 TABLE DATA public audit_log postgres
+5087; 0 17419 TABLE DATA public categories postgres
+5075; 0 17144 TABLE DATA public customers postgres
+5085; 0 17401 TABLE DATA public flyway_schema_history postgres
+5077; 0 17155 TABLE DATA public order_items postgres
+5079; 0 17166 TABLE DATA public orders postgres
+5081; 0 17180 TABLE DATA public price_history postgres
+5083; 0 17186 TABLE DATA public products postgres
+5089; 0 17647 TABLE DATA public promo_codes postgres
+5125; 0 0 SEQUENCE SET public audit_log_id_seq postgres
+5126; 0 0 SEQUENCE SET public categories_id_seq postgres
+5127; 0 0 SEQUENCE SET public customers_id_seq postgres
+5128; 0 0 SEQUENCE SET public order_items_id_seq postgres
+5129; 0 0 SEQUENCE SET public orders_id_seq postgres
+5130; 0 0 SEQUENCE SET public price_history_id_seq postgres
+5131; 0 0 SEQUENCE SET public products_id_seq postgres
+5132; 0 0 SEQUENCE SET public promo_codes_id_seq postgres
+4878; 2606 17207 CONSTRAINT public audit_log audit_log_pkey postgres
+4905; 2606 17430 CONSTRAINT public categories categories_name_key postgres
+4907; 2606 17428 CONSTRAINT public categories categories_pkey postgres
+4880; 2606 17209 CONSTRAINT public customers customers_email_key postgres
+4882; 2606 17211 CONSTRAINT public customers customers_pkey postgres
+4902; 2606 17416 CONSTRAINT public flyway_schema_history flyway_schema_history_pk postgres
+4888; 2606 17213 CONSTRAINT public order_items order_items_pkey postgres
+4895; 2606 17215 CONSTRAINT public orders orders_pkey postgres
+4897; 2606 17217 CONSTRAINT public price_history price_history_pkey postgres
+4900; 2606 17219 CONSTRAINT public products products_pkey postgres
+4909; 2606 17662 CONSTRAINT public promo_codes promo_codes_code_key postgres
+4911; 2606 17660 CONSTRAINT public promo_codes promo_codes_pkey postgres
+4903; 1259 18464 INDEX public flyway_schema_history_s_idx postgres
+4883; 1259 18456 INDEX public idx_customers_email_lower postgres
+4884; 1259 18455 INDEX public idx_customers_region postgres
+4885; 1259 18432 INDEX public idx_order_items_order postgres
+4886; 1259 18433 INDEX public idx_order_items_product postgres
+4889; 1259 18440 INDEX public idx_orders_active postgres
+4890; 1259 18438 INDEX public idx_orders_created_at postgres
+4891; 1259 18439 INDEX public idx_orders_customer_id postgres
+4892; 1259 18441 INDEX public idx_orders_status_created postgres
+4893; 1259 18442 INDEX public idx_orders_total_amount postgres
+4898; 1259 18435 INDEX public idx_products_name_lower postgres
+4912; 2606 17220 FK CONSTRAINT public order_items order_items_order_id_fkey postgres
+4913; 2606 17225 FK CONSTRAINT public order_items order_items_product_id_fkey postgres
+4914; 2606 17230 FK CONSTRAINT public orders orders_customer_id_fkey postgres
+4915; 2606 17663 FK CONSTRAINT public orders orders_promo_code_id_fkey postgres
+4916; 2606 17431 FK CONSTRAINT public products products_category_id_fkey postgres
+5072; 3256 17235 POLICY public orders app_active_orders postgres
+5071; 3256 17236 POLICY public orders app_insert_orders postgres
+5070; 3256 17237 POLICY public orders app_update_orders postgres
+5067; 0 17144 ROW SECURITY public customers postgres
+5069; 3256 17238 POLICY public customers customers_by_region postgres
+5068; 0 17166 ROW SECURITY public orders postgres
+2146; 826 17239 DEFAULT ACL public DEFAULT PRIVILEGES FOR TABLES postgres
+
+EXIT 0
+
+TIME 2026-12-11T13:26:44.045199+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_restore.exe --list D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_final_delivery.dump
+;
+; Archive created at 2026-12-11 16:26:32
+;     dbname: eshop
+;     TOC Entries: 114
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 18.7
+;     Dumped by pg_dump version: 18.7
+;
+;
+; Selected TOC Entries:
+;
+5096; 0 0 ACL - SCHEMA public pg_database_owner
+4; 3079 17275 EXTENSION - pg_stat_statements 
+5097; 0 0 COMMENT - EXTENSION pg_stat_statements 
+2; 3079 17343 EXTENSION - pgaudit 
+5098; 0 0 COMMENT - EXTENSION pgaudit 
+3; 3079 17362 EXTENSION - pgcrypto 
+5099; 0 0 COMMENT - EXTENSION pgcrypto 
+222; 1259 17136 TABLE public audit_log postgres
+5100; 0 0 ACL public TABLE audit_log postgres
+223; 1259 17143 SEQUENCE public audit_log_id_seq postgres
+5101; 0 0 SEQUENCE OWNED BY public audit_log_id_seq postgres
+5102; 0 0 ACL public SEQUENCE audit_log_id_seq postgres
+238; 1259 17419 TABLE public categories postgres
+5103; 0 0 COMMENT public TABLE categories postgres
+5104; 0 0 ACL public TABLE categories postgres
+237; 1259 17418 SEQUENCE public categories_id_seq postgres
+5105; 0 0 SEQUENCE OWNED BY public categories_id_seq postgres
+224; 1259 17144 TABLE public customers postgres
+5106; 0 0 ACL public TABLE customers postgres
+225; 1259 17154 SEQUENCE public customers_id_seq postgres
+5107; 0 0 SEQUENCE OWNED BY public customers_id_seq postgres
+5108; 0 0 ACL public SEQUENCE customers_id_seq postgres
+236; 1259 17401 TABLE public flyway_schema_history postgres
+5109; 0 0 ACL public TABLE flyway_schema_history postgres
+226; 1259 17155 TABLE public order_items postgres
+5110; 0 0 ACL public TABLE order_items postgres
+227; 1259 17165 SEQUENCE public order_items_id_seq postgres
+5111; 0 0 SEQUENCE OWNED BY public order_items_id_seq postgres
+5112; 0 0 ACL public SEQUENCE order_items_id_seq postgres
+228; 1259 17166 TABLE public orders postgres
+5113; 0 0 ACL public TABLE orders postgres
+229; 1259 17179 SEQUENCE public orders_id_seq postgres
+5114; 0 0 SEQUENCE OWNED BY public orders_id_seq postgres
+5115; 0 0 ACL public SEQUENCE orders_id_seq postgres
+241; 1259 17668 VIEW public orders_summary postgres
+5116; 0 0 ACL public TABLE orders_summary postgres
+230; 1259 17180 TABLE public price_history postgres
+5117; 0 0 ACL public TABLE price_history postgres
+231; 1259 17185 SEQUENCE public price_history_id_seq postgres
+5118; 0 0 SEQUENCE OWNED BY public price_history_id_seq postgres
+5119; 0 0 ACL public SEQUENCE price_history_id_seq postgres
+232; 1259 17186 TABLE public products postgres
+5120; 0 0 ACL public TABLE products postgres
+233; 1259 17199 SEQUENCE public products_id_seq postgres
+5121; 0 0 SEQUENCE OWNED BY public products_id_seq postgres
+5122; 0 0 ACL public SEQUENCE products_id_seq postgres
+240; 1259 17647 TABLE public promo_codes postgres
+5123; 0 0 ACL public TABLE promo_codes postgres
+239; 1259 17646 SEQUENCE public promo_codes_id_seq postgres
+5124; 0 0 SEQUENCE OWNED BY public promo_codes_id_seq postgres
+4852; 2604 17200 DEFAULT public audit_log id postgres
+4868; 2604 17422 DEFAULT public categories id postgres
+4854; 2604 17201 DEFAULT public customers id postgres
+4857; 2604 17202 DEFAULT public order_items id postgres
+4858; 2604 17203 DEFAULT public orders id postgres
+4862; 2604 17204 DEFAULT public price_history id postgres
+4864; 2604 17205 DEFAULT public products id postgres
+4869; 2604 17650 DEFAULT public promo_codes id postgres
+5073; 0 17136 TABLE DATA public audit_log postgres
+5087; 0 17419 TABLE DATA public categories postgres
+5075; 0 17144 TABLE DATA public customers postgres
+5085; 0 17401 TABLE DATA public flyway_schema_history postgres
+5077; 0 17155 TABLE DATA public order_items postgres
+5079; 0 17166 TABLE DATA public orders postgres
+5081; 0 17180 TABLE DATA public price_history postgres
+5083; 0 17186 TABLE DATA public products postgres
+5089; 0 17647 TABLE DATA public promo_codes postgres
+5125; 0 0 SEQUENCE SET public audit_log_id_seq postgres
+5126; 0 0 SEQUENCE SET public categories_id_seq postgres
+5127; 0 0 SEQUENCE SET public customers_id_seq postgres
+5128; 0 0 SEQUENCE SET public order_items_id_seq postgres
+5129; 0 0 SEQUENCE SET public orders_id_seq postgres
+5130; 0 0 SEQUENCE SET public price_history_id_seq postgres
+5131; 0 0 SEQUENCE SET public products_id_seq postgres
+5132; 0 0 SEQUENCE SET public promo_codes_id_seq postgres
+4878; 2606 17207 CONSTRAINT public audit_log audit_log_pkey postgres
+4905; 2606 17430 CONSTRAINT public categories categories_name_key postgres
+4907; 2606 17428 CONSTRAINT public categories categories_pkey postgres
+4880; 2606 17209 CONSTRAINT public customers customers_email_key postgres
+4882; 2606 17211 CONSTRAINT public customers customers_pkey postgres
+4902; 2606 17416 CONSTRAINT public flyway_schema_history flyway_schema_history_pk postgres
+4888; 2606 17213 CONSTRAINT public order_items order_items_pkey postgres
+4895; 2606 17215 CONSTRAINT public orders orders_pkey postgres
+4897; 2606 17217 CONSTRAINT public price_history price_history_pkey postgres
+4900; 2606 17219 CONSTRAINT public products products_pkey postgres
+4909; 2606 17662 CONSTRAINT public promo_codes promo_codes_code_key postgres
+4911; 2606 17660 CONSTRAINT public promo_codes promo_codes_pkey postgres
+4903; 1259 18464 INDEX public flyway_schema_history_s_idx postgres
+4883; 1259 18456 INDEX public idx_customers_email_lower postgres
+4884; 1259 18455 INDEX public idx_customers_region postgres
+4885; 1259 18432 INDEX public idx_order_items_order postgres
+4886; 1259 18433 INDEX public idx_order_items_product postgres
+4889; 1259 18440 INDEX public idx_orders_active postgres
+4890; 1259 18438 INDEX public idx_orders_created_at postgres
+4891; 1259 18439 INDEX public idx_orders_customer_id postgres
+4892; 1259 18441 INDEX public idx_orders_status_created postgres
+4893; 1259 18442 INDEX public idx_orders_total_amount postgres
+4898; 1259 18435 INDEX public idx_products_name_lower postgres
+4912; 2606 17220 FK CONSTRAINT public order_items order_items_order_id_fkey postgres
+4913; 2606 17225 FK CONSTRAINT public order_items order_items_product_id_fkey postgres
+4914; 2606 17230 FK CONSTRAINT public orders orders_customer_id_fkey postgres
+4915; 2606 17663 FK CONSTRAINT public orders orders_promo_code_id_fkey postgres
+4916; 2606 17431 FK CONSTRAINT public products products_category_id_fkey postgres
+5072; 3256 17235 POLICY public orders app_active_orders postgres
+5071; 3256 17236 POLICY public orders app_insert_orders postgres
+5070; 3256 17237 POLICY public orders app_update_orders postgres
+5067; 0 17144 ROW SECURITY public customers postgres
+5069; 3256 17238 POLICY public customers customers_by_region postgres
+5068; 0 17166 ROW SECURITY public orders postgres
+2146; 826 17239 DEFAULT ACL public DEFAULT PRIVILEGES FOR TABLES postgres
+
+EXIT 0
+
+TIME 2026-12-11T14:18:59.829453+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_restore.exe --list D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_final_delivery.dump
+;
+; Archive created at 2026-12-11 17:18:49
+;     dbname: eshop
+;     TOC Entries: 120
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 18.7
+;     Dumped by pg_dump version: 18.7
+;
+;
+; Selected TOC Entries:
+;
+5102; 0 0 ACL - SCHEMA public pg_database_owner
+4; 3079 17275 EXTENSION - pg_stat_statements 
+5103; 0 0 COMMENT - EXTENSION pg_stat_statements 
+2; 3079 17343 EXTENSION - pgaudit 
+5104; 0 0 COMMENT - EXTENSION pgaudit 
+3; 3079 17362 EXTENSION - pgcrypto 
+5105; 0 0 COMMENT - EXTENSION pgcrypto 
+222; 1259 17136 TABLE public audit_log postgres
+5106; 0 0 ACL public TABLE audit_log postgres
+223; 1259 17143 SEQUENCE public audit_log_id_seq postgres
+5107; 0 0 SEQUENCE OWNED BY public audit_log_id_seq postgres
+5108; 0 0 ACL public SEQUENCE audit_log_id_seq postgres
+238; 1259 17419 TABLE public categories postgres
+5109; 0 0 COMMENT public TABLE categories postgres
+5110; 0 0 ACL public TABLE categories postgres
+237; 1259 17418 SEQUENCE public categories_id_seq postgres
+5111; 0 0 SEQUENCE OWNED BY public categories_id_seq postgres
+224; 1259 17144 TABLE public customers postgres
+5112; 0 0 ACL public TABLE customers postgres
+225; 1259 17154 SEQUENCE public customers_id_seq postgres
+5113; 0 0 SEQUENCE OWNED BY public customers_id_seq postgres
+5114; 0 0 ACL public SEQUENCE customers_id_seq postgres
+236; 1259 17401 TABLE public flyway_schema_history postgres
+5115; 0 0 ACL public TABLE flyway_schema_history postgres
+226; 1259 17155 TABLE public order_items postgres
+5116; 0 0 ACL public TABLE order_items postgres
+227; 1259 17165 SEQUENCE public order_items_id_seq postgres
+5117; 0 0 SEQUENCE OWNED BY public order_items_id_seq postgres
+5118; 0 0 ACL public SEQUENCE order_items_id_seq postgres
+228; 1259 17166 TABLE public orders postgres
+5119; 0 0 ACL public TABLE orders postgres
+229; 1259 17179 SEQUENCE public orders_id_seq postgres
+5120; 0 0 SEQUENCE OWNED BY public orders_id_seq postgres
+5121; 0 0 ACL public SEQUENCE orders_id_seq postgres
+241; 1259 17668 VIEW public orders_summary postgres
+5122; 0 0 ACL public TABLE orders_summary postgres
+230; 1259 17180 TABLE public price_history postgres
+5123; 0 0 ACL public TABLE price_history postgres
+231; 1259 17185 SEQUENCE public price_history_id_seq postgres
+5124; 0 0 SEQUENCE OWNED BY public price_history_id_seq postgres
+5125; 0 0 ACL public SEQUENCE price_history_id_seq postgres
+232; 1259 17186 TABLE public products postgres
+5126; 0 0 ACL public TABLE products postgres
+233; 1259 17199 SEQUENCE public products_id_seq postgres
+5127; 0 0 SEQUENCE OWNED BY public products_id_seq postgres
+5128; 0 0 ACL public SEQUENCE products_id_seq postgres
+240; 1259 17647 TABLE public promo_codes postgres
+5129; 0 0 ACL public TABLE promo_codes postgres
+239; 1259 17646 SEQUENCE public promo_codes_id_seq postgres
+5130; 0 0 SEQUENCE OWNED BY public promo_codes_id_seq postgres
+4852; 2604 17200 DEFAULT public audit_log id postgres
+4868; 2604 17422 DEFAULT public categories id postgres
+4854; 2604 17201 DEFAULT public customers id postgres
+4857; 2604 17202 DEFAULT public order_items id postgres
+4858; 2604 17203 DEFAULT public orders id postgres
+4862; 2604 17204 DEFAULT public price_history id postgres
+4864; 2604 17205 DEFAULT public products id postgres
+4869; 2604 17650 DEFAULT public promo_codes id postgres
+5079; 0 17136 TABLE DATA public audit_log postgres
+5093; 0 17419 TABLE DATA public categories postgres
+5081; 0 17144 TABLE DATA public customers postgres
+5091; 0 17401 TABLE DATA public flyway_schema_history postgres
+5083; 0 17155 TABLE DATA public order_items postgres
+5085; 0 17166 TABLE DATA public orders postgres
+5087; 0 17180 TABLE DATA public price_history postgres
+5089; 0 17186 TABLE DATA public products postgres
+5095; 0 17647 TABLE DATA public promo_codes postgres
+5131; 0 0 SEQUENCE SET public audit_log_id_seq postgres
+5132; 0 0 SEQUENCE SET public categories_id_seq postgres
+5133; 0 0 SEQUENCE SET public customers_id_seq postgres
+5134; 0 0 SEQUENCE SET public order_items_id_seq postgres
+5135; 0 0 SEQUENCE SET public orders_id_seq postgres
+5136; 0 0 SEQUENCE SET public price_history_id_seq postgres
+5137; 0 0 SEQUENCE SET public products_id_seq postgres
+5138; 0 0 SEQUENCE SET public promo_codes_id_seq postgres
+4878; 2606 17207 CONSTRAINT public audit_log audit_log_pkey postgres
+4905; 2606 17430 CONSTRAINT public categories categories_name_key postgres
+4907; 2606 17428 CONSTRAINT public categories categories_pkey postgres
+4880; 2606 17209 CONSTRAINT public customers customers_email_key postgres
+4882; 2606 17211 CONSTRAINT public customers customers_pkey postgres
+4902; 2606 17416 CONSTRAINT public flyway_schema_history flyway_schema_history_pk postgres
+4888; 2606 17213 CONSTRAINT public order_items order_items_pkey postgres
+4895; 2606 17215 CONSTRAINT public orders orders_pkey postgres
+4897; 2606 17217 CONSTRAINT public price_history price_history_pkey postgres
+4900; 2606 17219 CONSTRAINT public products products_pkey postgres
+4909; 2606 17662 CONSTRAINT public promo_codes promo_codes_code_key postgres
+4911; 2606 17660 CONSTRAINT public promo_codes promo_codes_pkey postgres
+4903; 1259 18464 INDEX public flyway_schema_history_s_idx postgres
+4883; 1259 18456 INDEX public idx_customers_email_lower postgres
+4884; 1259 18455 INDEX public idx_customers_region postgres
+4885; 1259 18432 INDEX public idx_order_items_order postgres
+4886; 1259 18433 INDEX public idx_order_items_product postgres
+4889; 1259 18440 INDEX public idx_orders_active postgres
+4890; 1259 18438 INDEX public idx_orders_created_at postgres
+4891; 1259 18439 INDEX public idx_orders_customer_id postgres
+4892; 1259 18441 INDEX public idx_orders_status_created postgres
+4893; 1259 18442 INDEX public idx_orders_total_amount postgres
+4898; 1259 18435 INDEX public idx_products_name_lower postgres
+4912; 2606 17220 FK CONSTRAINT public order_items order_items_order_id_fkey postgres
+4913; 2606 17225 FK CONSTRAINT public order_items order_items_product_id_fkey postgres
+4914; 2606 17230 FK CONSTRAINT public orders orders_customer_id_fkey postgres
+4915; 2606 17663 FK CONSTRAINT public orders orders_promo_code_id_fkey postgres
+4916; 2606 17431 FK CONSTRAINT public products products_category_id_fkey postgres
+5078; 3256 17235 POLICY public orders app_active_orders postgres
+5077; 3256 17236 POLICY public orders app_insert_orders postgres
+5076; 3256 17237 POLICY public orders app_update_orders postgres
+5067; 0 17144 ROW SECURITY public customers postgres
+5072; 3256 17238 POLICY public customers customers_by_region postgres
+5070; 3256 33728 POLICY public customers manager_insert postgres
+5074; 3256 33731 POLICY public orders manager_insert postgres
+5071; 3256 33727 POLICY public customers manager_select postgres
+5075; 3256 33730 POLICY public orders manager_select postgres
+5069; 3256 33729 POLICY public customers manager_update postgres
+5073; 3256 33732 POLICY public orders manager_update postgres
+5068; 0 17166 ROW SECURITY public orders postgres
+2146; 826 17239 DEFAULT ACL public DEFAULT PRIVILEGES FOR TABLES postgres
+
+EXIT 0

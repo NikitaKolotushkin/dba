@@ -1,0 +1,37 @@
+{
+  "time": "2026-12-11 17:25:59.06203+03",
+  "generated_markdown_local_links_checked": 576,
+  "missing_local_links": [],
+  "generated_UTF8_errors": [],
+  "historical_console_decoding_warnings": [
+    "environment\\server.txt",
+    "verification\\initdb_sync_complete.txt",
+    "verification\\initial_server.txt",
+    "verification\\progress_probe.txt",
+    "reports\\lab_01\\evidence\\02_before.txt",
+    "reports\\lab_01\\evidence\\07_after.txt",
+    "reports\\lab_02\\evidence\\03_initial_counts.txt",
+    "reports\\lab_02\\evidence\\13_role_results.txt",
+    "reports\\lab_03\\evidence\\05_hba.txt",
+    "reports\\lab_08\\evidence\\10_key_acl.txt",
+    "reports\\lab_09\\evidence\\17_v004_error.txt"
+  ],
+  "TOML_parsed": [
+    "flyway.toml",
+    "reports\\lab_09\\flyway_V003_plan.toml"
+  ],
+  "ten_reports_author_and_group_correct": true,
+  "project_sections": 9,
+  "actual_password_SCRAM_backup_secret_matches": [],
+  "private_key_files": [],
+  "decoded_custom_dumps_scanned": true,
+  "Python_helpers_compile": true,
+  "teacher_source_demo_secrets_preserved_unchanged": true,
+  "excluded_from_publication": [
+    "Redgate cache",
+    "__pycache__",
+    "actual private directory",
+    "PGDATA",
+    "physical backups"
+  ]
+}
