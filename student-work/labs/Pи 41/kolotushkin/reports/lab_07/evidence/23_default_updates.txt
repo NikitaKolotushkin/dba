@@ -1,0 +1,11 @@
+
+TIME 2026-12-10T19:17:43.949375+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+UPDATE 1000
+ pg_stat_force_next_flush 
+--------------------------
+ 
+(1 row)
+
+
+EXIT 0

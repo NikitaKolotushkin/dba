@@ -1,0 +1,6 @@
+
+TIME 2026-12-10T19:17:34.438621+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+CREATE INDEX
+
+EXIT 0

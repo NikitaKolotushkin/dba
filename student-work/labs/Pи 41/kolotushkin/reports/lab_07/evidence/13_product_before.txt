@@ -1,0 +1,20 @@
+                                                                 QUERY PLAN                                                                  
+---------------------------------------------------------------------------------------------------------------------------------------------
+ Finalize Aggregate  (cost=9126.47..9126.48 rows=1 width=16) (actual time=1539.199..1558.075 rows=1.00 loops=1)
+   Buffers: shared hit=5000
+   ->  Gather  (cost=9126.24..9126.45 rows=2 width=16) (actual time=1538.828..1558.053 rows=3.00 loops=1)
+         Workers Planned: 2
+         Workers Launched: 2
+         Buffers: shared hit=5000
+         ->  Partial Aggregate  (cost=8126.24..8126.26 rows=1 width=16) (actual time=1480.793..1480.795 rows=1.00 loops=3)
+               Buffers: shared hit=5000
+               ->  Parallel Seq Scan on order_items  (cost=0.00..8125.00 rows=249 width=4) (actual time=0.205..1480.206 rows=198.67 loops=3)
+                     Filter: (product_id = 42)
+                     Rows Removed by Filter: 199801
+                     Buffers: shared hit=5000
+ Planning:
+   Buffers: shared hit=81
+ Planning Time: 5.525 ms
+ Execution Time: 1558.693 ms
+(16 rows)
+

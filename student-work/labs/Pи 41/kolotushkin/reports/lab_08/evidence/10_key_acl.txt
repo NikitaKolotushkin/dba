@@ -1,0 +1,7 @@
+
+TIME 2026-12-10T19:23:55.901252+00:00
+COMMAND C:\Windows\System32\icacls.exe D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\pgdata\server.key /inheritance:r /grant:r *S-1-5-21-540512695-803640201-1041103083-1006:(R)
+��ࠡ�⠭�� 䠩�: D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\pgdata\server.key
+�ᯥ譮 ��ࠡ�⠭� 1 䠩���; �� 㤠���� ��ࠡ���� 0 䠩���
+
+EXIT 0

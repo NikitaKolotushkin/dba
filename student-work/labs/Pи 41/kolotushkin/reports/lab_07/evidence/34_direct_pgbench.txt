@@ -1,0 +1,18 @@
+Captured UTC after pgbench completion (label corrected): 2026-12-10T19:22:23.452960+00:00
+ROLE app_backend; RLS enabled; port 55433; clients=50 threads=4 duration=30s
+pgbench (18.7)
+transaction type: D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\outputs\Kolotushkin_DBA\reports\lab_07\select.sql
+scaling factor: 1
+query mode: simple
+number of clients: 50
+number of threads: 4
+maximum number of tries: 1
+duration: 30 s
+number of transactions actually processed: 161579
+number of failed transactions: 0 (0.000%)
+latency average = 9.120 ms
+initial connection time = 1657.572 ms
+tps = 5482.490666 (without initial connection time)
+
+EXIT 0
+Elapsed 42.375

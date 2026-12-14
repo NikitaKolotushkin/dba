@@ -1,0 +1,27 @@
+
+TIME 2026-12-10T19:20:56.961573+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ current_user | count 
+--------------+-------
+ app_backend  |  9833
+(1 row)
+
+ schemaname | tablename |    policyname     | permissive |    roles    |  cmd   |                            qual                             |                         with_check                          
+------------+-----------+-------------------+------------+-------------+--------+-------------------------------------------------------------+-------------------------------------------------------------
+ public     | orders    | app_active_orders | PERMISSIVE | {eshop_app} | SELECT | (status = ANY (ARRAY['pending'::text, 'processing'::text])) | 
+ public     | orders    | app_insert_orders | PERMISSIVE | {eshop_app} | INSERT |                                                             | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+ public     | orders    | app_update_orders | PERMISSIVE | {eshop_app} | UPDATE | (status = ANY (ARRAY['pending'::text, 'processing'::text])) | (status = ANY (ARRAY['pending'::text, 'processing'::text]))
+(3 rows)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:20:57.314832+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ postgres_all_orders 
+---------------------
+              200000
+(1 row)
+
+
+EXIT 0

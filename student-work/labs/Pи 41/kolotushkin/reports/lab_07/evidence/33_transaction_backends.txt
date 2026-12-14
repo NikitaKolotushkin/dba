@@ -1,0 +1,30 @@
+
+TIME 2026-12-10T19:21:29.813116+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        | app_backends 
+-------------------------------+--------------
+ 2026-12-10 22:21:29.775764+03 |           10
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:21:35.489612+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        | app_backends 
+-------------------------------+--------------
+ 2026-12-10 22:21:35.460558+03 |           10
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:21:40.979854+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        | app_backends 
+-------------------------------+--------------
+ 2026-12-10 22:21:40.972679+03 |           10
+(1 row)
+
+
+EXIT 0

@@ -1,0 +1,22 @@
+                                                                  QUERY PLAN                                                                   
+-----------------------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on orders  (cost=291.16..819.36 rows=158 width=39) (actual time=5.742..7.405 rows=147.00 loops=1)
+   Recheck Cond: ((status = 'pending'::text) AND (created_at >= (now() - '30 days'::interval)))
+   Heap Blocks: exact=142
+   Buffers: shared hit=194
+   ->  BitmapAnd  (cost=291.16..291.16 rows=158 width=0) (actual time=5.617..5.620 rows=0.00 loops=1)
+         Buffers: shared hit=52
+         ->  Bitmap Index Scan on idx_orders_active  (cost=0.00..49.29 rows=3867 width=0) (actual time=0.408..0.409 rows=3922.00 loops=1)
+               Index Cond: (status = 'pending'::text)
+               Index Searches: 1
+               Buffers: shared hit=5
+         ->  Bitmap Index Scan on idx_orders_created_at  (cost=0.00..241.54 rows=8149 width=0) (actual time=4.962..4.962 rows=8124.00 loops=1)
+               Index Cond: (created_at >= (now() - '30 days'::interval))
+               Index Searches: 1
+               Buffers: shared hit=47
+ Planning:
+   Buffers: shared hit=143
+ Planning Time: 7.409 ms
+ Execution Time: 7.562 ms
+(18 rows)
+
