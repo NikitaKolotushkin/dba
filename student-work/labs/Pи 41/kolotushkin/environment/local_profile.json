@@ -1,0 +1,14 @@
+{
+  "host": "127.0.0.1",
+  "port": 55433,
+  "pool_port": 6433,
+  "database": "eshop",
+  "stand": "D:/dba-work/Ruzieva_DBA_20261207/work/kolotushkin",
+  "pgdata": "D:/dba-work/Ruzieva_DBA_20261207/work/kolotushkin/pgdata",
+  "pg_bin": "D:/dba-work/Ruzieva_DBA_20261207/tools/PostgreSQL18/bin",
+  "pgbouncer_exe": "D:/dba-work/Ruzieva_DBA_20261207/tools/PgBouncer/pgbouncer.exe",
+  "pgbouncer_config": "D:/dba-work/Ruzieva_DBA_20261207/work/kolotushkin/pgbouncer/pgbouncer.ini",
+  "flyway": "D:/dba-work/Ruzieva_DBA_20261207/tools/Flyway/flyway-10.22.0/flyway.cmd",
+  "credentials_file": "D:/dba-work/Ruzieva_DBA_20261207/work/kolotushkin/private/credentials.json",
+  "dbeaver_workspace": "D:/dba-work/Ruzieva_DBA_20261207/work/kolotushkin/gui_workspace"
+}

@@ -1,0 +1,12 @@
+DROP POLICY IF EXISTS manager_select ON public.customers;
+CREATE POLICY manager_select ON public.customers FOR SELECT TO eshop_manager USING (true);
+DROP POLICY IF EXISTS manager_insert ON public.customers;
+CREATE POLICY manager_insert ON public.customers FOR INSERT TO eshop_manager WITH CHECK (true);
+DROP POLICY IF EXISTS manager_update ON public.customers;
+CREATE POLICY manager_update ON public.customers FOR UPDATE TO eshop_manager USING (true) WITH CHECK (true);
+DROP POLICY IF EXISTS manager_select ON public.orders;
+CREATE POLICY manager_select ON public.orders FOR SELECT TO eshop_manager USING (true);
+DROP POLICY IF EXISTS manager_insert ON public.orders;
+CREATE POLICY manager_insert ON public.orders FOR INSERT TO eshop_manager WITH CHECK (true);
+DROP POLICY IF EXISTS manager_update ON public.orders;
+CREATE POLICY manager_update ON public.orders FOR UPDATE TO eshop_manager USING (true) WITH CHECK (true);
