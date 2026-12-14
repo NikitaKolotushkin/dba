@@ -1,0 +1,8 @@
+{
+  "time": "2026-12-10 22:48:38.414828+03",
+  "database": "eshop_v004_error",
+  "query_family": "SELECT c.name, COUNT(o.id) AS order_count, SUM(o.total_amount) AS revenue\nFROM   customers c\nLEFT   JOIN orders o ON o.customer_id = c.id\nGROUP  BY c.id, c.name\nORDER  BY revenue DESC NULLS LAST",
+  "stage": "controlled follow-up after lab10 on pre-rename isolated copy",
+  "OS_cache_not_reset": true,
+  "multiset_results_equal": true
+}

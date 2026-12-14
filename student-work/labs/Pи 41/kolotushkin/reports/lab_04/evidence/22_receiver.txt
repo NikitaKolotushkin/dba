@@ -1,0 +1,11 @@
+
+TIME 2026-12-10T19:26:58.859652+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+CREATE DATABASE
+
+EXIT 0
+
+TIME 2026-12-10T19:26:59.525212+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_restore.exe -w -d k_pending_dump_receiver D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\pending_drill.dump
+
+EXIT 0

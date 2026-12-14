@@ -1,0 +1,5 @@
+
+TIME 2026-12-10T19:12:58.654782+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_restore.exe -w -d eshop_pending_recovery D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_100extra.dump
+
+EXIT 0

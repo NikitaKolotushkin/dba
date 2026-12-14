@@ -1,0 +1,78 @@
+
+TIME 2026-12-10T19:13:52.228339+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+    relname    | seq_scan | idx_scan | n_live_tup | n_dead_tup | dead_pct |         last_vacuum          | last_autovacuum | last_autoanalyze 
+---------------+----------+----------+------------+------------+----------+------------------------------+-----------------+------------------
+ audit_log     |        1 |        0 |          0 |          0 |          |                              |                 | 
+ customers     |        5 |        0 |          3 |          0 |      0.0 |                              |                 | 
+ order_items   |        5 |        0 |          4 |          0 |      0.0 |                              |                 | 
+ orders        |        8 |        0 |          3 |          3 |     50.0 |                              |                 | 
+ price_history |        1 |        0 |          0 |          0 |          |                              |                 | 
+ products      |       26 |        0 |          3 |          0 |      0.0 | 2026-12-10 22:13:51.08598+03 |                 | 
+(6 rows)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:13:52.408214+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+  table_name   |     index_name      | idx_scan | index_size 
+---------------+---------------------+----------+------------
+ order_items   | order_items_pkey    |        0 | 16 kB
+ customers     | customers_email_key |        0 | 16 kB
+ customers     | customers_pkey      |        0 | 16 kB
+ orders        | orders_pkey         |        0 | 16 kB
+ products      | products_pkey       |        0 | 16 kB
+ audit_log     | audit_log_pkey      |        0 | 8192 bytes
+ price_history | price_history_pkey  |        0 | 8192 bytes
+(7 rows)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:13:52.571260+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ cache_hit_pct 
+---------------
+         99.97
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:13:52.740355+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+                               config_file                                
+--------------------------------------------------------------------------
+ D:/dba-work/Ruzieva_DBA_20261207/work/kolotushkin/pgdata/postgresql.conf
+(1 row)
+
+                      data_directory                      
+----------------------------------------------------------
+ D:/dba-work/Ruzieva_DBA_20261207/work/kolotushkin/pgdata
+(1 row)
+
+ logging_collector 
+-------------------
+ on
+(1 row)
+
+      pg_current_logfile       
+-------------------------------
+ log/postgresql-2026-12-10.log
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:13:52.991790+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+                                  sourcefile                                   |            name            | setting | applied | error 
+-------------------------------------------------------------------------------+----------------------------+---------+---------+-------
+ D:/dba-work/Ruzieva_DBA_20261207/work/kolotushkin/pgdata/postgresql.conf      | logging_collector          | on      | t       | 
+ D:/dba-work/Ruzieva_DBA_20261207/work/kolotushkin/pgdata/postgresql.auto.conf | log_min_duration_statement | 500     | t       | 
+ D:/dba-work/Ruzieva_DBA_20261207/work/kolotushkin/pgdata/postgresql.auto.conf | log_lock_waits             | on      | t       | 
+(3 rows)
+
+
+EXIT 0

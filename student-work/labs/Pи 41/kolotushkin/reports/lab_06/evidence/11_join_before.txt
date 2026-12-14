@@ -1,0 +1,47 @@
+                                                                              QUERY PLAN                                                                               
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sort  (cost=13993.99..13997.03 rows=1217 width=71) (actual time=236.858..246.499 rows=412.00 loops=1)
+   Sort Key: (sum((oi.unit_price * (oi.quantity)::numeric))) DESC
+   Sort Method: quicksort  Memory: 52kB
+   Buffers: shared hit=7551
+   ->  GroupAggregate  (cost=13759.46..13931.62 rows=1217 width=71) (actual time=234.695..246.081 rows=412.00 loops=1)
+         Group Key: o.id, c.email
+         Buffers: shared hit=7548
+         ->  Gather Merge  (cost=13759.46..13901.20 rows=1217 width=49) (actual time=234.646..244.799 rows=1236.00 loops=1)
+               Workers Planned: 2
+               Workers Launched: 2
+               Buffers: shared hit=7548
+               ->  Sort  (cost=12759.44..12760.70 rows=507 width=49) (actual time=186.823..186.862 rows=412.00 loops=3)
+                     Sort Key: o.id, c.email
+                     Sort Method: quicksort  Memory: 54kB
+                     Buffers: shared hit=7548
+                     Worker 0:  Sort Method: quicksort  Memory: 55kB
+                     Worker 1:  Sort Method: quicksort  Memory: 51kB
+                     ->  Hash Join  (cost=4553.92..12736.66 rows=507 width=49) (actual time=68.782..184.768 rows=412.00 loops=3)
+                           Hash Cond: (o.customer_id = c.id)
+                           Buffers: shared hit=7516
+                           ->  Parallel Hash Join  (cost=4074.34..12230.60 rows=10080 width=35) (actual time=61.065..173.368 rows=8124.00 loops=3)
+                                 Hash Cond: (oi.order_id = o.id)
+                                 Buffers: shared hit=6865
+                                 ->  Parallel Seq Scan on order_items oi  (cost=0.00..7500.00 rows=250000 width=18) (actual time=0.594..34.987 rows=200000.00 loops=3)
+                                       Buffers: shared hit=5000
+                                 ->  Parallel Hash  (cost=4012.49..4012.49 rows=4948 width=25) (actual time=60.288..60.289 rows=2708.00 loops=3)
+                                       Buckets: 16384  Batches: 1  Memory Usage: 640kB
+                                       Buffers: shared hit=1865
+                                       ->  Parallel Seq Scan on orders o  (cost=0.00..4012.49 rows=4948 width=25) (actual time=0.028..56.740 rows=2708.00 loops=3)
+                                             Filter: (created_at > (now() - '30 days'::interval))
+                                             Rows Removed by Filter: 63959
+                                             Buffers: shared hit=1865
+                           ->  Hash  (cost=467.00..467.00 rows=1007 width=30) (actual time=7.476..7.476 rows=1007.00 loops=3)
+                                 Buckets: 1024  Batches: 1  Memory Usage: 71kB
+                                 Buffers: shared hit=651
+                                 ->  Seq Scan on customers c  (cost=0.00..467.00 rows=1007 width=30) (actual time=1.578..7.002 rows=1007.00 loops=3)
+                                       Filter: (region = 'MSK'::text)
+                                       Rows Removed by Filter: 18993
+                                       Buffers: shared hit=651
+ Planning:
+   Buffers: shared hit=245
+ Planning Time: 12.403 ms
+ Execution Time: 246.746 ms
+(43 rows)
+

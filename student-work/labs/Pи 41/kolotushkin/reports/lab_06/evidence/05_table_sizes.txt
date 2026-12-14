@@ -1,0 +1,13 @@
+
+TIME 2026-12-10T19:15:42.055852+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+   relname   | pages |  size   
+-------------+-------+---------
+ order_items |  5000 | 39 MB
+ orders      |  1788 | 14 MB
+ products    |    10 | 80 kB
+ customers   |   217 | 1736 kB
+(4 rows)
+
+
+EXIT 0

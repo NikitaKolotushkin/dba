@@ -1,0 +1,20 @@
+                                                                 QUERY PLAN                                                                  
+---------------------------------------------------------------------------------------------------------------------------------------------
+ Sort  (cost=5943.37..6044.97 rows=40640 width=39) (actual time=37.789..44.978 rows=40227.00 loops=1)
+   Sort Key: created_at
+   Sort Method: quicksort  Memory: 3630kB
+   Buffers: shared hit=1827
+   ->  Bitmap Heap Scan on orders  (cost=459.26..2832.26 rows=40640 width=39) (actual time=2.386..19.518 rows=40227.00 loops=1)
+         Recheck Cond: (status = 'delivered'::text)
+         Heap Blocks: exact=1788
+         Buffers: shared hit=1824
+         ->  Bitmap Index Scan on idx_orders_status  (cost=0.00..449.10 rows=40640 width=0) (actual time=2.025..2.025 rows=40227.00 loops=1)
+               Index Cond: (status = 'delivered'::text)
+               Index Searches: 1
+               Buffers: shared hit=36
+ Planning:
+   Buffers: shared hit=151
+ Planning Time: 9.995 ms
+ Execution Time: 47.561 ms
+(16 rows)
+

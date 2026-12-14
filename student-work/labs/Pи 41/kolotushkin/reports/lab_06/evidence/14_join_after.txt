@@ -1,0 +1,44 @@
+                                                                             QUERY PLAN                                                                              
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sort  (cost=3973.07..3976.11 rows=1218 width=71) (actual time=19.639..19.666 rows=412.00 loops=1)
+   Sort Key: (sum((oi.unit_price * (oi.quantity)::numeric))) DESC
+   Sort Method: quicksort  Memory: 52kB
+   Buffers: shared hit=4487
+   ->  HashAggregate  (cost=3895.42..3910.64 rows=1218 width=71) (actual time=19.181..19.388 rows=412.00 loops=1)
+         Group Key: o.id, c.email
+         Batches: 1  Memory Usage: 209kB
+         Buffers: shared hit=4484
+         ->  Nested Loop  (cost=409.61..3880.19 rows=1218 width=49) (actual time=2.612..17.954 rows=1236.00 loops=1)
+               Buffers: shared hit=4484
+               ->  Hash Join  (cost=409.19..2436.48 rows=406 width=39) (actual time=2.581..11.520 rows=412.00 loops=1)
+                     Hash Cond: (o.customer_id = c.id)
+                     Buffers: shared hit=2012
+                     ->  Bitmap Heap Scan on orders o  (cost=154.92..2161.04 rows=8064 width=25) (actual time=1.274..8.723 rows=8124.00 loops=1)
+                           Recheck Cond: (created_at > (now() - '30 days'::interval))
+                           Heap Blocks: exact=1769
+                           Buffers: shared hit=1794
+                           ->  Bitmap Index Scan on idx_orders_created_at  (cost=0.00..152.90 rows=8064 width=0) (actual time=0.978..0.979 rows=8124.00 loops=1)
+                                 Index Cond: (created_at > (now() - '30 days'::interval))
+                                 Index Searches: 1
+                                 Buffers: shared hit=25
+                     ->  Hash  (cost=241.68..241.68 rows=1007 width=30) (actual time=1.291..1.292 rows=1007.00 loops=1)
+                           Buckets: 1024  Batches: 1  Memory Usage: 71kB
+                           Buffers: shared hit=218
+                           ->  Bitmap Heap Scan on customers c  (cost=12.09..241.68 rows=1007 width=30) (actual time=0.122..1.091 rows=1007.00 loops=1)
+                                 Recheck Cond: (region = 'MSK'::text)
+                                 Heap Blocks: exact=216
+                                 Buffers: shared hit=218
+                                 ->  Bitmap Index Scan on idx_customers_region  (cost=0.00..11.84 rows=1007 width=0) (actual time=0.077..0.078 rows=1007.00 loops=1)
+                                       Index Cond: (region = 'MSK'::text)
+                                       Index Searches: 1
+                                       Buffers: shared hit=2
+               ->  Index Scan using idx_order_items_order on order_items oi  (cost=0.42..3.53 rows=3 width=18) (actual time=0.008..0.015 rows=3.00 loops=412)
+                     Index Cond: (order_id = o.id)
+                     Index Searches: 412
+                     Buffers: shared hit=2472
+ Planning:
+   Buffers: shared hit=330
+ Planning Time: 14.434 ms
+ Execution Time: 20.010 ms
+(40 rows)
+

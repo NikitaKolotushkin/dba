@@ -1,0 +1,12 @@
+
+TIME 2026-12-10T19:48:38.218652+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop_v004_error
+BEGIN
+ mismatches 
+------------
+          0
+(1 row)
+
+ROLLBACK
+
+EXIT 0

@@ -1,0 +1,29 @@
+{
+  "before": [
+    {
+      "table_name": "order_items",
+      "rows": 4,
+      "digest": "622734cd1922abef816fd6f467f5fdb2"
+    },
+    {
+      "table_name": "orders",
+      "rows": 103,
+      "digest": "d37c870c51a18f61f3574f004f8c94e8"
+    }
+  ],
+  "after": [
+    {
+      "table_name": "order_items",
+      "rows": 4,
+      "digest": "622734cd1922abef816fd6f467f5fdb2"
+    },
+    {
+      "table_name": "orders",
+      "rows": 103,
+      "digest": "d37c870c51a18f61f3574f004f8c94e8"
+    }
+  ],
+  "surviving_orders_unchanged": true,
+  "restored_from_actual_custom_dump": true,
+  "dependent_items_restored": true
+}

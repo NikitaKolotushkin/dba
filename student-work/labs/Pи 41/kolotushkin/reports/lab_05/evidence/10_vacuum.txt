@@ -1,0 +1,95 @@
+
+TIME 2026-12-10T19:13:49.167137+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ALTER TABLE
+
+EXIT 0
+
+TIME 2026-12-10T19:13:49.331391+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        |    relname    | n_live_tup | n_dead_tup | dead_pct | bytes | last_vacuum | last_autovacuum 
+-------------------------------+---------------+------------+------------+----------+-------+-------------+-----------------
+ 2026-12-10 22:13:49.316694+03 | audit_log     |          0 |          0 |          |     0 |             | 
+ 2026-12-10 22:13:49.318139+03 | customers     |          3 |          0 |     0.00 |  8192 |             | 
+ 2026-12-10 22:13:49.319681+03 | order_items   |          4 |          0 |     0.00 |  8192 |             | 
+ 2026-12-10 22:13:49.320956+03 | orders        |          3 |          3 |    50.00 |  8192 |             | 
+ 2026-12-10 22:13:49.322584+03 | price_history |          0 |          0 |          |     0 |             | 
+ 2026-12-10 22:13:49.322942+03 | products      |          3 |          0 |     0.00 |  8192 |             | 
+(6 rows)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:13:49.609943+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+DO
+ pg_stat_force_next_flush 
+--------------------------
+ 
+(1 row)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:13:50.930355+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        |    relname    | n_live_tup | n_dead_tup | dead_pct | bytes | last_vacuum | last_autovacuum 
+-------------------------------+---------------+------------+------------+----------+-------+-------------+-----------------
+ 2026-12-10 22:13:50.915784+03 | audit_log     |          0 |          0 |          |     0 |             | 
+ 2026-12-10 22:13:50.91646+03  | customers     |          3 |          0 |     0.00 |  8192 |             | 
+ 2026-12-10 22:13:50.918325+03 | order_items   |          4 |          0 |     0.00 |  8192 |             | 
+ 2026-12-10 22:13:50.919921+03 | orders        |          3 |          3 |    50.00 |  8192 |             | 
+ 2026-12-10 22:13:50.921554+03 | price_history |          0 |          0 |          |     0 |             | 
+ 2026-12-10 22:13:50.92197+03  | products      |          3 |         60 |    95.24 |  8192 |             | 
+(6 rows)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:13:51.105864+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+VACUUM
+
+EXIT 0
+
+TIME 2026-12-10T19:13:51.247374+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        |    relname    | n_live_tup | n_dead_tup | dead_pct | bytes |         last_vacuum          | last_autovacuum 
+-------------------------------+---------------+------------+------------+----------+-------+------------------------------+-----------------
+ 2026-12-10 22:13:51.23508+03  | audit_log     |          0 |          0 |          |     0 |                              | 
+ 2026-12-10 22:13:51.235888+03 | customers     |          3 |          0 |     0.00 |  8192 |                              | 
+ 2026-12-10 22:13:51.237558+03 | order_items   |          4 |          0 |     0.00 |  8192 |                              | 
+ 2026-12-10 22:13:51.238667+03 | orders        |          3 |          3 |    50.00 |  8192 |                              | 
+ 2026-12-10 22:13:51.239922+03 | price_history |          0 |          0 |          |     0 |                              | 
+ 2026-12-10 22:13:51.240251+03 | products      |          3 |          0 |     0.00 |  8192 | 2026-12-10 22:13:51.08598+03 | 
+(6 rows)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:13:51.424669+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+VACUUM
+
+EXIT 0
+
+TIME 2026-12-10T19:13:51.701312+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        clock_timestamp        |    relname    | n_live_tup | n_dead_tup | dead_pct | bytes |         last_vacuum          | last_autovacuum 
+-------------------------------+---------------+------------+------------+----------+-------+------------------------------+-----------------
+ 2026-12-10 22:13:51.688136+03 | audit_log     |          0 |          0 |          |     0 |                              | 
+ 2026-12-10 22:13:51.688744+03 | customers     |          3 |          0 |     0.00 |  8192 |                              | 
+ 2026-12-10 22:13:51.690169+03 | order_items   |          4 |          0 |     0.00 |  8192 |                              | 
+ 2026-12-10 22:13:51.691291+03 | orders        |          3 |          3 |    50.00 |  8192 |                              | 
+ 2026-12-10 22:13:51.692592+03 | price_history |          0 |          0 |          |     0 |                              | 
+ 2026-12-10 22:13:51.692918+03 | products      |          3 |          0 |     0.00 |  8192 | 2026-12-10 22:13:51.08598+03 | 
+(6 rows)
+
+
+EXIT 0
+
+TIME 2026-12-10T19:13:51.979943+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+ALTER TABLE
+
+EXIT 0

@@ -1,0 +1,12 @@
+
+TIME 2026-12-10T19:12:59.186696+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+DELETE 101
+   status   | count 
+------------+-------
+ processing |     1
+ delivered  |     1
+(2 rows)
+
+
+EXIT 0

@@ -1,0 +1,16 @@
+
+TIME 2026-12-10T19:15:27.680342+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+        server_started         |    preload_now     
+-------------------------------+--------------------
+ 2026-12-10 22:14:32.722714+03 | pg_stat_statements
+(1 row)
+
+CREATE EXTENSION
+ count 
+-------
+    11
+(1 row)
+
+
+EXIT 0

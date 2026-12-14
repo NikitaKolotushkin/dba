@@ -1,0 +1,41 @@
+                                                                              QUERY PLAN                                                                               
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sort  (cost=10874.73..10877.23 rows=1000 width=30) (actual time=395.422..399.076 rows=1000.00 loops=1)
+   Sort Key: (sum(oi.quantity)) DESC
+   Sort Method: quicksort  Memory: 71kB
+   Buffers: shared hit=40 read=5030
+   ->  Finalize GroupAggregate  (cost=10523.38..10824.90 rows=1000 width=30) (actual time=393.342..398.604 rows=1000.00 loops=1)
+         Group Key: p.id
+         Buffers: shared hit=40 read=5030
+         ->  Gather Merge  (cost=10523.38..10802.90 rows=2400 width=30) (actual time=393.327..397.766 rows=3000.00 loops=1)
+               Workers Planned: 2
+               Workers Launched: 2
+               Buffers: shared hit=40 read=5030
+               ->  Sort  (cost=9523.36..9525.86 rows=1000 width=30) (actual time=300.415..300.528 rows=1000.00 loops=3)
+                     Sort Key: p.id
+                     Sort Method: quicksort  Memory: 71kB
+                     Buffers: shared hit=40 read=5030
+                     Worker 0:  Sort Method: quicksort  Memory: 71kB
+                     Worker 1:  Sort Method: quicksort  Memory: 71kB
+                     ->  Partial HashAggregate  (cost=9463.53..9473.53 rows=1000 width=30) (actual time=299.204..299.569 rows=1000.00 loops=3)
+                           Group Key: p.id
+                           Batches: 1  Memory Usage: 121kB
+                           Buffers: shared hit=24 read=5030
+                           Worker 0:  Batches: 1  Memory Usage: 121kB
+                           Worker 1:  Batches: 1  Memory Usage: 121kB
+                           ->  Hash Join  (cost=33.50..8213.53 rows=250000 width=26) (actual time=8.609..194.778 rows=200000.00 loops=3)
+                                 Hash Cond: (oi.product_id = p.id)
+                                 Buffers: shared hit=24 read=5030
+                                 ->  Parallel Seq Scan on order_items oi  (cost=0.00..7521.00 rows=250000 width=12) (actual time=3.115..45.315 rows=200000.00 loops=3)
+                                       Buffers: shared read=5021
+                                 ->  Hash  (cost=21.00..21.00 rows=1000 width=22) (actual time=5.285..5.286 rows=1000.00 loops=3)
+                                       Buckets: 1024  Batches: 1  Memory Usage: 63kB
+                                       Buffers: shared hit=24 read=9
+                                       ->  Seq Scan on products p  (cost=0.00..21.00 rows=1000 width=22) (actual time=2.258..4.828 rows=1000.00 loops=3)
+                                             Buffers: shared hit=24 read=9
+ Planning:
+   Buffers: shared hit=179 read=16 dirtied=1
+ Planning Time: 21.374 ms
+ Execution Time: 400.054 ms
+(37 rows)
+

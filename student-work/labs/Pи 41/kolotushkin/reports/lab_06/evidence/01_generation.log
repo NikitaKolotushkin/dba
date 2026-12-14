@@ -1,0 +1,16 @@
+
+TIME 2026-12-10T19:15:25.936677+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\outputs\Kolotushkin_DBA\reports\lab_06\generate.sql
+TRUNCATE TABLE
+ setseed 
+---------
+ 
+(1 row)
+
+INSERT 0 20000
+INSERT 0 1000
+INSERT 0 200000
+INSERT 0 600000
+ANALYZE
+
+EXIT 0

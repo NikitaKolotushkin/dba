@@ -1,0 +1,22 @@
+
+TIME 2026-12-10T19:26:56.354459+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+CREATE DATABASE
+
+EXIT 0
+
+TIME 2026-12-10T19:26:56.952228+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_restore.exe -w -d k_pending_drill D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_20261210.dump
+
+EXIT 0
+
+TIME 2026-12-10T19:26:57.181931+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d k_pending_drill
+ setseed 
+---------
+ 
+(1 row)
+
+INSERT 0 100
+
+EXIT 0

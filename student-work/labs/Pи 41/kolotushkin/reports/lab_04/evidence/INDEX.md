@@ -1,0 +1,18 @@
+# Протоколы лабораторной 4
+
+- [01_selected_restore.log](01_selected_restore.log)
+- [02_full_restore.log](02_full_restore.log)
+- [03_disaster.log](03_disaster.log)
+- [04_logical_recovery.log](04_logical_recovery.log)
+- [05_independent_before.txt](05_independent_before.txt)
+- [06_extra_dump.log](06_extra_dump.log)
+- [07_staging_restore.log](07_staging_restore.log)
+- [08_pending_deleted.txt](08_pending_deleted.txt)
+- [09_pending_restored.txt](09_pending_restored.txt)
+- [10_ready_for_lab05.log](10_ready_for_lab05.log)
+- [20_drill.txt](20_drill.txt)
+- [21_fresh_dump.txt](21_fresh_dump.txt)
+- [22_receiver.txt](22_receiver.txt)
+- [23_delete_pending.txt](23_delete_pending.txt)
+- [24_restore_pending.txt](24_restore_pending.txt)
+- [25_hash_equality.json](25_hash_equality.json)
