@@ -89,8 +89,8 @@
     },
     {
       "path": "README.md",
-      "bytes": ,
-      "sha256": ""
+      "bytes": 3803,
+      "sha256": "c131adbbd2a8ba1ab40a55b39cae3d8c3910113c256893e0a0eb1278f2e3e6fb"
     },
     {
       "path": "reports/lab_01/chinook_backup.sql",
