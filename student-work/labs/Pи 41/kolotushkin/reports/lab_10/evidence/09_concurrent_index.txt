@@ -1,0 +1,16 @@
+
+TIME 2026-12-10T19:32:01.288784+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+CREATE INDEX
+
+EXIT 0
+
+TIME 2026-12-10T19:32:01.602740+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop
+         relname         | indisvalid 
+-------------------------+------------
+ idx_orders_total_amount | t
+(1 row)
+
+
+EXIT 0

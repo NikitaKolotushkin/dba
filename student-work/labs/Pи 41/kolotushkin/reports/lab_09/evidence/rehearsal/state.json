@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-10 22:59:34.796936+03",
+  "target": "127.0.0.1:55433/k_v003_target/public",
+  "baseline_and_V002_present": true,
+  "V003_still_pending": true,
+  "trial_database": "k_v003_trial",
+  "trial_success_and_validate": true,
+  "blocked_trial_rolled_back": true,
+  "lock_timeout_SQLSTATE": "55P03",
+  "statement_timeout_SQLSTATE": "57014",
+  "lock_timeout": "3s",
+  "statement_timeout": "90s",
+  "target_backup": "D:\\dba-work\\Ruzieva_DBA_20261207\\work\\kolotushkin\\backups\\target_pre_V003.dump",
+  "backup_bytes": 12352823,
+  "backup_sha256": "a87d16c733c4d96af0024a1b1c04f82437929714162c0236738b524e72aa89ed",
+  "agreed_window": null,
+  "agreed_operator": null
+}

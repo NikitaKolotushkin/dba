@@ -1,0 +1,5 @@
+
+TIME 2026-12-10T19:28:43.488884+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_dump.exe -w -Fc -d eshop -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\pre_v004.dump
+
+EXIT 0

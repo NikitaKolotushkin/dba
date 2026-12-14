@@ -1,0 +1,22 @@
+
+TIME 2026-12-10T19:57:25.486260+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+CREATE DATABASE
+
+EXIT 0
+
+TIME 2026-12-10T19:57:39.188883+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_restore.exe -w --exit-on-error -d k_v003_trial D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\pre_v003.dump
+
+EXIT 0
+
+TIME 2026-12-10T19:57:40.370362+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+CREATE DATABASE
+
+EXIT 0
+
+TIME 2026-12-10T19:57:52.272776+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_restore.exe -w --exit-on-error -d k_v003_target D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\pre_v003.dump
+
+EXIT 0

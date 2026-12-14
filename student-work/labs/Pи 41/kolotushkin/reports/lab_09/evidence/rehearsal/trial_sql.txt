@@ -1,0 +1,35 @@
+
+TIME 2026-12-10T19:59:14.442874+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d k_v003_trial
+   code    | discount_pct | valid_until | is_active | usable_today 
+-----------+--------------+-------------+-----------+--------------
+ SALE20    |        20.00 | 2024-10-01  | t         | f
+ WELCOME10 |        10.00 | 2025-12-31  | t         | f
+(2 rows)
+
+ count  
+--------
+ 200000
+(1 row)
+
+              conname              |                             pg_get_constraintdef                             
+-----------------------------------+------------------------------------------------------------------------------
+ promo_codes_code_key              | UNIQUE (code)
+ promo_codes_code_not_null         | NOT NULL code
+ promo_codes_discount_pct_check    | CHECK (((discount_pct >= (1)::numeric) AND (discount_pct <= (99)::numeric)))
+ promo_codes_discount_pct_not_null | NOT NULL discount_pct
+ promo_codes_id_not_null           | NOT NULL id
+ promo_codes_is_active_not_null    | NOT NULL is_active
+ promo_codes_pkey                  | PRIMARY KEY (id)
+(7 rows)
+
+BEGIN
+   id   | promo_code_id 
+--------+---------------
+ 200001 |              
+(1 row)
+
+INSERT 0 1
+ROLLBACK
+
+EXIT 0

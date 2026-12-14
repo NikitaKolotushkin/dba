@@ -1,0 +1,12 @@
+2026-12-10 22:58:05 MSK [1060]: [1-1] user=postgres,db=k_v003_target,app=kolotushkin_v003_plan,client=127.0.0.1 LOG:  KNA_V003_LIMITS db=k_v003_target lock=3s statement=90s
+2026-12-10 22:58:05 MSK [2216]: [1-1] user=postgres,db=k_v003_target,app=kolotushkin_v003_plan,client=127.0.0.1 LOG:  KNA_V003_LIMITS db=k_v003_target lock=3s statement=90s
+2026-12-10 22:58:17 MSK [6584]: [1-1] user=postgres,db=k_v003_target,app=kolotushkin_v003_plan,client=127.0.0.1 LOG:  KNA_V003_LIMITS db=k_v003_target lock=3s statement=90s
+2026-12-10 22:58:18 MSK [21740]: [1-1] user=postgres,db=k_v003_target,app=kolotushkin_v003_plan,client=127.0.0.1 LOG:  KNA_V003_LIMITS db=k_v003_target lock=3s statement=90s
+2026-12-10 22:58:31 MSK [14028]: [1-1] user=postgres,db=k_v003_trial,app=kolotushkin_v003_plan,client=127.0.0.1 LOG:  KNA_V003_LIMITS db=k_v003_trial lock=3s statement=90s
+2026-12-10 22:58:32 MSK [6088]: [1-1] user=postgres,db=k_v003_trial,app=kolotushkin_v003_plan,client=127.0.0.1 LOG:  KNA_V003_LIMITS db=k_v003_trial lock=3s statement=90s
+2026-12-10 22:58:48 MSK [12504]: [1-1] user=postgres,db=k_v003_trial,app=kolotushkin_v003_plan,client=127.0.0.1 LOG:  KNA_V003_LIMITS db=k_v003_trial lock=3s statement=90s
+2026-12-10 22:58:49 MSK [18024]: [1-1] user=postgres,db=k_v003_trial,app=kolotushkin_v003_plan,client=127.0.0.1 LOG:  KNA_V003_LIMITS db=k_v003_trial lock=3s statement=90s
+2026-12-10 22:59:01 MSK [29300]: [1-1] user=postgres,db=k_v003_trial,app=kolotushkin_v003_plan,client=127.0.0.1 LOG:  KNA_V003_LIMITS db=k_v003_trial lock=3s statement=90s
+2026-12-10 22:59:02 MSK [29452]: [1-1] user=postgres,db=k_v003_trial,app=kolotushkin_v003_plan,client=127.0.0.1 LOG:  KNA_V003_LIMITS db=k_v003_trial lock=3s statement=90s
+2026-12-10 22:59:13 MSK [29196]: [1-1] user=postgres,db=k_v003_trial,app=kolotushkin_v003_plan,client=127.0.0.1 LOG:  KNA_V003_LIMITS db=k_v003_trial lock=3s statement=90s
+2026-12-10 22:59:13 MSK [29248]: [1-1] user=postgres,db=k_v003_trial,app=kolotushkin_v003_plan,client=127.0.0.1 LOG:  KNA_V003_LIMITS db=k_v003_trial lock=3s statement=90s

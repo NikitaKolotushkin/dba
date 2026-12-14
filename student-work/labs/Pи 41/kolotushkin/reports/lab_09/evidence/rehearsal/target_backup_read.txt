@@ -1,0 +1,5 @@
+
+TIME 2026-12-10T19:59:34.551768+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_restore.exe -f NUL D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\target_pre_V003.dump
+
+EXIT 0

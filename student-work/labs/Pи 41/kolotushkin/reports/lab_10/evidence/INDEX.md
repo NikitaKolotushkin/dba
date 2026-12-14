@@ -1,0 +1,17 @@
+# Протоколы лабораторной 10
+
+- [01_v005_failure.txt](01_v005_failure.txt)
+- [02_v005_actual_info.txt](02_v005_actual_info.txt)
+- [03_v005_schema_history.txt](03_v005_schema_history.txt)
+- [04_repair_after_withdrawal.txt](04_repair_after_withdrawal.txt)
+- [05_v006.txt](05_v006.txt)
+- [06_v007.txt](06_v007.txt)
+- [07_actual_default_now.txt](07_actual_default_now.txt)
+- [08_v008_and_repeatable.txt](08_v008_and_repeatable.txt)
+- [09_concurrent_index.txt](09_concurrent_index.txt)
+- [10_vacuumdb_full.txt](10_vacuumdb_full.txt)
+- [11_reindexdb.txt](11_reindexdb.txt)
+- [12_final_validate.txt](12_final_validate.txt)
+- [13_schema_dump.log](13_schema_dump.log)
+- [14_final_checks.txt](14_final_checks.txt)
+- [15_final_data_backup.log](15_final_data_backup.log)

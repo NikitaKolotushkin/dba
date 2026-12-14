@@ -1,0 +1,14 @@
+[environments.default]
+url = "jdbc:postgresql://127.0.0.1:55433/k_v003_target?sslmode=require&ApplicationName=kolotushkin_v003_plan&options=-c%20lock_timeout%3D3s%20-c%20statement_timeout%3D90s"
+user = "postgres"
+schemas = ["public"]
+defaultSchema = "public"
+connectRetries = 0
+initSql = "DO $$ BEGIN IF current_setting('lock_timeout')::interval <> interval '3 seconds' OR current_setting('statement_timeout')::interval <> interval '90 seconds' THEN RAISE EXCEPTION 'KNA limits not applied'; END IF; RAISE LOG 'KNA_V003_LIMITS db=% lock=% statement=%',current_database(),current_setting('lock_timeout'),current_setting('statement_timeout'); END $$;"
+
+[flyway]
+locations = ["filesystem:./reports/lab_09/release_V003"]
+target = "003"
+cleanDisabled = true
+validateOnMigrate = true
+outOfOrder = false

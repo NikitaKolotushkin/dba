@@ -1,0 +1,28 @@
+
+TIME 2026-12-10T19:32:37.674169+00:00
+COMMAND D:\tools\flyway-dist\flyway-10.22.0\flyway.cmd -configFiles=D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\outputs\Kolotushkin_DBA\flyway.toml info
+A more recent version of Flyway is available. Find out more about Flyway 13.14.0 at https://rd.gt/3rXiSlV
+
+Flyway OSS Edition 10.22.0 by Redgate
+
+See release notes here: https://rd.gt/416ObMi
+Database: jdbc:postgresql://127.0.0.1:55433/eshop (PostgreSQL 18.7)
+WARNING: Flyway upgrade recommended: PostgreSQL 18.7 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 17.
+Schema version: 008
+
++------------+---------+-----------------------------+----------+---------------------+------------+----------+
+| Category   | Version | Description                 | Type     | Installed On        | State      | Undoable |
++------------+---------+-----------------------------+----------+---------------------+------------+----------+
+|            | 1       | initial_eshop_schema        | BASELINE | 2026-12-10 22:25:29 | Baseline   | No       |
+| Versioned  | 002     | add products category       | SQL      | 2026-12-10 22:25:55 | Success    | No       |
+| Versioned  | 003     | create promo codes          | SQL      | 2026-12-10 22:27:54 | Success    | No       |
+| Repeatable |         | orders summary view         | SQL      | 2026-12-10 22:28:06 | Superseded |          |
+| Versioned  | 004     | add customer loyalty points | SQL      | 2026-12-10 22:30:05 | Success    | No       |
+| Versioned  | 006     | fix manager id              | SQL      | 2026-12-10 22:30:56 | Success    | No       |
+| Versioned  | 007     | add confirmed at safe       | SQL      | 2026-12-10 22:31:27 | Success    | No       |
+| Versioned  | 008     | rename customer name        | SQL      | 2026-12-10 22:31:59 | Success    | No       |
+| Repeatable |         | orders summary view         | SQL      | 2026-12-10 22:32:00 | Success    |          |
++------------+---------+-----------------------------+----------+---------------------+------------+----------+
+
+
+EXIT 0

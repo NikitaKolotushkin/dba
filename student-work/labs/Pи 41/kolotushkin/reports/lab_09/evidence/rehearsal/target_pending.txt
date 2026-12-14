@@ -1,0 +1,22 @@
+TIME 2026-12-10T19:58:18.573287+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\Flyway\flyway-10.22.0\flyway.cmd -configFiles=D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\outputs\Kolotushkin_DBA\reports\lab_09\flyway_V003_plan.toml info
+A more recent version of Flyway is available. Find out more about Flyway 13.14.0 at https://rd.gt/3rXiSlV
+
+Flyway OSS Edition 10.22.0 by Redgate
+
+See release notes here: https://rd.gt/416ObMi
+Database: jdbc:postgresql://127.0.0.1:55433/k_v003_target?sslmode=require&ApplicationName=kolotushkin_v003_plan&options=-c%20lock_timeout%3D3s%20-c%20statement_timeout%3D90s (PostgreSQL 18.7)
+WARNING: Flyway upgrade recommended: PostgreSQL 18.7 is newer than this version of Flyway and support has not been tested. The latest supported version of PostgreSQL is 17.
+Schema version: 002
+
++-----------+---------+-----------------------+----------+---------------------+----------+----------+
+| Category  | Version | Description           | Type     | Installed On        | State    | Undoable |
++-----------+---------+-----------------------+----------+---------------------+----------+----------+
+|           | 1       | initial_eshop_schema  | BASELINE | 2026-12-10 22:25:29 | Baseline | No       |
+| Versioned | 002     | add products category | SQL      | 2026-12-10 22:25:55 | Success  | No       |
+| Versioned | 003     | create promo codes    | SQL      |                     | Pending  | No       |
++-----------+---------+-----------------------+----------+---------------------+----------+----------+
+
+
+EXIT 0
+WALL_SECONDS 12.687999999849126
