@@ -1,0 +1,10 @@
+private/
+pgdata/
+wal_archive/
+Redgate/
+__pycache__/
+*.pyc
+.env
+.pgpass
+userlist.txt
+server.key
