@@ -1,0 +1,30 @@
+
+TIME 2026-12-10T19:08:25.503187+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_dump.exe -w -d eshop -Fp -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_plain.sql
+
+EXIT 0
+
+TIME 2026-12-10T19:08:26.585383+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_dump.exe -w -d eshop -Fc -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_20261210.dump
+
+EXIT 0
+
+TIME 2026-12-10T19:08:27.594124+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_dump.exe -w -d eshop --schema-only -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_schema.sql
+
+EXIT 0
+
+TIME 2026-12-10T19:08:28.840462+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_dump.exe -w -d eshop --data-only -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_data.sql
+
+EXIT 0
+
+TIME 2026-12-10T19:08:30.098224+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_dump.exe -w -d eshop -t orders -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\orders_only.sql
+
+EXIT 0
+
+TIME 2026-12-10T19:08:31.402742+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_dump.exe -w -d eshop -Fd -j 4 -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\eshop_dir
+
+EXIT 0

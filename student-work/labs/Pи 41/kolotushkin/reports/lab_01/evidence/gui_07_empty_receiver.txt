@@ -1,0 +1,10 @@
+
+TIME 2026-12-10T20:01:48.704292+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d chinook
+        clock_timestamp        | current_database | inet_server_port | public_tables 
+-------------------------------+------------------+------------------+---------------
+ 2026-12-10 23:01:48.694881+03 | chinook          |            55433 |             0
+(1 row)
+
+
+EXIT 0

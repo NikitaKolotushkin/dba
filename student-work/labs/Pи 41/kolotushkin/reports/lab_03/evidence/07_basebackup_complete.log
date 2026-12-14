@@ -1,0 +1,13 @@
+
+TIME 2026-12-10T19:12:43.473499+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_basebackup.exe -w -h 127.0.0.1 -p 55433 -U repl_user -D D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\basebackup_complete -Fp -Xs -P --checkpoint=fast
+waiting for checkpoint
+   83/43680 kB (0%), 0/1 tablespace
+11297/43680 kB (25%), 0/1 tablespace
+19276/43680 kB (44%), 0/1 tablespace
+26974/43680 kB (61%), 0/1 tablespace
+42834/43680 kB (98%), 0/1 tablespace
+43690/43690 kB (100%), 0/1 tablespace
+43690/43690 kB (100%), 1/1 tablespace
+
+EXIT 0

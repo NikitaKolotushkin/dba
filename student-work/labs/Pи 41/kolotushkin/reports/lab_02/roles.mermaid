@@ -1,0 +1,8 @@
+flowchart LR
+    DBA[postgres: администрирование] --> RO[eshop_readonly: чтение]
+    DBA --> APP[eshop_app: приложение]
+    DBA --> REPORT[eshop_report: отчётность]
+    DBA --> MANAGER[eshop_manager: SELECT INSERT UPDATE]
+    RO --> IV[analyst_ivanova]
+    APP --> AB[app_backend]
+    REPORT --> PE[analyst_petrov]

@@ -1,0 +1,38 @@
+
+TIME 2026-12-10T19:08:22.411749+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -a -d eshop -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\outputs\Kolotushkin_DBA\reports\lab_02\step_08.sql
+-- Установить параметр сеанса и проверить
+
+SET ROLE analyst_ivanova;
+
+SET
+SET app.current_region = 'MSK';
+
+SET
+SELECT * FROM customers;    -- только MSK: Анна и Мария
+
+ id |     name      |       email       |      phone       | region |          created_at           
+----+---------------+-------------------+------------------+--------+-------------------------------
+  1 | Анна Петрова  | anna@example.com  | +7-900-111-22-33 | MSK    | 2026-12-10 22:08:20.637033+03
+  3 | Мария Козлова | maria@example.com | +7-900-333-44-55 | MSK    | 2026-12-10 22:08:20.637033+03
+(2 ������)
+
+
+
+SET app.current_region = 'SPB';
+
+SET
+SELECT * FROM customers;    -- только SPB: Игорь
+
+ id |     name      |      email       |      phone       | region |          created_at           
+----+---------------+------------------+------------------+--------+-------------------------------
+  2 | Игорь Сидоров | igor@example.com | +7-900-222-33-44 | SPB    | 2026-12-10 22:08:20.637033+03
+(1 ������)
+
+
+
+RESET ROLE;
+
+RESET
+
+EXIT 0

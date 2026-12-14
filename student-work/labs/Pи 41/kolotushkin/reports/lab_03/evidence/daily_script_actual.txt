@@ -1,0 +1,3 @@
+Готово: D:/dba-work/Ruzieva_DBA_20261207/work/kolotushkin/backups/daily/eshop_20261211_161929.dump
+
+EXIT 0

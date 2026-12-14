@@ -1,0 +1,10 @@
+
+TIME 2026-12-10T19:08:32.541846+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_dumpall.exe -w --globals-only -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\private\globals_private.sql
+
+EXIT 0
+
+TIME 2026-12-10T19:08:33.183757+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_dumpall.exe -w --globals-only --no-role-passwords -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\outputs\Kolotushkin_DBA\reports\lab_03\globals.sql
+
+EXIT 0

@@ -1,0 +1,5 @@
+
+TIME 2026-12-10T19:08:14.268950+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_dump.exe -w -Fp -d chinook -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\outputs\Kolotushkin_DBA\reports\lab_01\chinook_backup.sql
+
+EXIT 0

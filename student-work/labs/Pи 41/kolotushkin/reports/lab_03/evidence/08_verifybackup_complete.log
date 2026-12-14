@@ -1,0 +1,6 @@
+
+TIME 2026-12-10T19:12:45.634180+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_verifybackup.exe D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\basebackup_complete
+backup successfully verified
+
+EXIT 0

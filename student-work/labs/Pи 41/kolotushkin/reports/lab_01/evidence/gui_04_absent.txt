@@ -1,0 +1,9 @@
+
+TIME 2026-12-10T20:00:23.308439+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d postgres
+ clock_timestamp | inet_server_port | datname 
+-----------------+------------------+---------
+(0 rows)
+
+
+EXIT 0

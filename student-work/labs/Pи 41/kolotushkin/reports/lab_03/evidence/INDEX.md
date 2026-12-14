@@ -1,0 +1,16 @@
+# Протоколы лабораторной 3
+
+- [01_backups.log](01_backups.log)
+- [02_custom_list.txt](02_custom_list.txt)
+- [03_globals.log](03_globals.log)
+- [04_replication_role.log](04_replication_role.log)
+- [05_hba.txt](05_hba.txt)
+- [06_archive_config.log](06_archive_config.log)
+- [07_basebackup.log](07_basebackup.log)
+- [07_basebackup_complete.log](07_basebackup_complete.log)
+- [08_verifybackup_complete.log](08_verifybackup_complete.log)
+- [09_wal.txt](09_wal.txt)
+- [daily_script_actual.txt](daily_script_actual.txt)
+- [daily_script_initial_path_error.txt](daily_script_initial_path_error.txt)
+- [daily_script_receipt.json](daily_script_receipt.json)
+- [gui_plain_in_vscode.jpg](gui_plain_in_vscode.jpg)

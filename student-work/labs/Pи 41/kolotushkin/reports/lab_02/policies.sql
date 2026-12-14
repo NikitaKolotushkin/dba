@@ -1,0 +1,10 @@
+CREATE POLICY customers_by_region ON customers FOR SELECT TO eshop_readonly USING ((region = current_setting('app.current_region'::text, true)));
+CREATE POLICY manager_insert ON customers FOR INSERT TO eshop_manager WITH CHECK (true);
+CREATE POLICY manager_select ON customers FOR SELECT TO eshop_manager USING (true);
+CREATE POLICY manager_update ON customers FOR UPDATE TO eshop_manager USING (true) WITH CHECK (true);
+CREATE POLICY app_active_orders ON orders FOR SELECT TO eshop_app USING ((status = ANY (ARRAY['pending'::text, 'processing'::text])));
+CREATE POLICY app_insert_orders ON orders FOR INSERT TO eshop_app WITH CHECK ((status = ANY (ARRAY['pending'::text, 'processing'::text])));
+CREATE POLICY app_update_orders ON orders FOR UPDATE TO eshop_app USING ((status = ANY (ARRAY['pending'::text, 'processing'::text]))) WITH CHECK ((status = ANY (ARRAY['pending'::text, 'processing'::text])));
+CREATE POLICY manager_insert ON orders FOR INSERT TO eshop_manager WITH CHECK (true);
+CREATE POLICY manager_select ON orders FOR SELECT TO eshop_manager USING (true);
+CREATE POLICY manager_update ON orders FOR UPDATE TO eshop_manager USING (true) WITH CHECK (true);

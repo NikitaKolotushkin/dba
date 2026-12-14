@@ -1,0 +1,3 @@
+D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\outputs\Kolotushkin_DBA\scripts\backup_eshop.sh: line 16: pg_dump: command not found
+
+EXIT 127

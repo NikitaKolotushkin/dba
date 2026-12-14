@@ -1,0 +1,9 @@
+
+TIME 2026-12-10T19:11:01.337475+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\pg_basebackup.exe -w -h 127.0.0.1 -U repl_user -D D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\backups\basebackup -Fp -Xs -P
+�������� ����������� �����
+   83/43678 �� (0%), ��������� ������������ 0/1
+pg_basebackup: ������: ����������� ����� ������ ����������: ERROR:  requested WAL segment 000000010000000000000003 has already been removed
+pg_basebackup: ������: ������� ������� ���������� ����������
+
+EXIT 1

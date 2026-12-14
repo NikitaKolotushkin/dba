@@ -1,0 +1,9 @@
+
+TIME 2026-12-10T19:08:20.673803+00:00
+COMMAND D:\dba-work\Ruzieva_DBA_20261207\tools\PostgreSQL18\bin\psql.exe -X -w -v ON_ERROR_STOP=1 -d eshop -f D:\dba-work\Ruzieva_DBA_20261207\work\kolotushkin\outputs\Kolotushkin_DBA\reports\lab_02\roles.sql
+INSERT 0 3
+INSERT 0 3
+INSERT 0 3
+INSERT 0 4
+
+EXIT 0

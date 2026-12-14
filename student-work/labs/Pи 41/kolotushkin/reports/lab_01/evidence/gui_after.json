@@ -1,0 +1,60 @@
+{
+  "all_11_tables_match_before": true,
+  "tables": [
+    {
+      "table_name": "album",
+      "rows": 347,
+      "digest": "1892304bb459faca62ce3dbd8bf713eb"
+    },
+    {
+      "table_name": "artist",
+      "rows": 275,
+      "digest": "6a27c6a359c0a7214f3f4d39be3f96a0"
+    },
+    {
+      "table_name": "customer",
+      "rows": 59,
+      "digest": "99c20eff6df691fa2118f12f2ed82cbd"
+    },
+    {
+      "table_name": "employee",
+      "rows": 8,
+      "digest": "f6f43995493e9e94bcf11ebb0efa7a0b"
+    },
+    {
+      "table_name": "genre",
+      "rows": 25,
+      "digest": "244180f8899d7af600b5af2d95470244"
+    },
+    {
+      "table_name": "invoice",
+      "rows": 412,
+      "digest": "d22733cda58a9fdbedbdb2eef5142ce8"
+    },
+    {
+      "table_name": "invoice_line",
+      "rows": 2240,
+      "digest": "608a1c612c9a9cf99c46e9c0b7d6111a"
+    },
+    {
+      "table_name": "media_type",
+      "rows": 5,
+      "digest": "911c7e01a4ccb84dfa873f6aafcbbd3d"
+    },
+    {
+      "table_name": "playlist",
+      "rows": 18,
+      "digest": "fa43bf706dcdb80cc5a86530ec5add2b"
+    },
+    {
+      "table_name": "playlist_track",
+      "rows": 8715,
+      "digest": "d59d000cd365a609211a239462359980"
+    },
+    {
+      "table_name": "track",
+      "rows": 3503,
+      "digest": "efe83d27136f645aac081dc9a8f0aaf7"
+    }
+  ]
+}
